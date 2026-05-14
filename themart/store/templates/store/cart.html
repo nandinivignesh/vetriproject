@@ -1,0 +1,129 @@
+{% extends 'base.html' %}
+
+{% load static %}
+
+{% block content %}
+
+<div class="container mt-5">
+
+    <h1 class="mb-4">
+
+        Shopping Cart
+
+    </h1>
+
+
+    <table class="table">
+
+        <thead>
+
+            <tr>
+
+                <th>Image</th>
+
+                <th>Product</th>
+
+                <th>Price</th>
+
+                <th>Quantity</th>
+
+                <th>Total</th>
+
+            </tr>
+
+        </thead>
+
+
+        <tbody>
+
+            {% for item in cart_items %}
+
+            <tr>
+
+                <td>
+
+                    <img src="{{ item.product.image.url }}"
+                    width="100">
+
+                </td>
+
+                <td>
+
+                    {{ item.product.name }}
+
+                </td>
+
+                <td>
+
+                    ${{ item.product.price }}
+
+                </td>
+
+                <td>
+
+    <div class="qty-box">
+
+        <!-- MINUS -->
+
+        <a href="{% url 'decrease_quantity' item.id %}"
+        class="qty-btn">
+
+            -
+
+        </a>
+
+
+        <!-- QUANTITY -->
+
+        <span class="qty-number">
+
+            {{ item.quantity }}
+
+        </span>
+
+
+        <!-- PLUS -->
+
+        <a href="{% url 'increase_quantity' item.id %}"
+        class="qty-btn">
+
+            +
+
+        </a>
+
+    </div>
+
+</td>
+
+                <td>
+
+                    ${{ item.total_price }}
+
+                </td>
+
+            </tr>
+
+            {% endfor %}
+
+        </tbody>
+
+    </table>
+
+
+    <h2 class="text-end">
+
+        Grand Total : ${{ total }}
+
+    </h2>
+
+</div>
+
+<div class="text-end mt-4">
+
+    <a href="{% url 'checkout' %}" class="btn btn-dark px-5 py-3">
+        Proceed To Checkout
+    </a>
+
+</div>
+
+{% endblock %}

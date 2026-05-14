@@ -1,0 +1,1351 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TheMart</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<style>
+    /* =========================
+   NAVBAR RESPONSIVE
+========================= */
+
+@media(max-width:991px){
+
+    /* TOP HEADER */
+
+    .top-header .row{
+        text-align:center;
+        gap:10px;
+    }
+
+
+
+    /* NAVBAR */
+
+    .main-navbar{
+        padding:20px 0;
+    }
+
+    .main-navbar .row{
+        flex-direction:column;
+        gap:20px;
+    }
+
+
+
+    /* LOGO */
+
+    .logo{
+        font-size:40px;
+        text-align:center;
+    }
+
+
+
+    /* SEARCH */
+
+    .search-box{
+        width:100%;
+    }
+
+    .search-input{
+        width:100%;
+    }
+
+
+
+    /* ICONS */
+
+    .nav-icons{
+        text-align:center;
+    }
+
+    .nav-icons a{
+        font-size:28px;
+        margin:0 10px;
+    }
+
+
+
+    /* MENU */
+
+    .menu-list{
+        flex-wrap:wrap;
+        padding:15px 10px;
+    }
+
+    .menu-list li{
+        margin:10px 12px;
+    }
+
+
+
+    /* MEGA MENU */
+
+    .mega-menu{
+        width:100%;
+        left:0;
+        position:static;
+
+        opacity:1;
+        visibility:visible;
+
+        display:none;
+
+        margin-top:15px;
+    }
+
+    .mega-parent:hover .mega-menu{
+        display:block;
+    }
+
+}
+
+
+
+/* MOBILE */
+
+@media(max-width:576px){
+
+    .logo{
+        font-size:32px;
+    }
+
+    .search-input{
+        height:45px;
+        font-size:14px;
+    }
+
+    .search-btn{
+        width:50px;
+    }
+
+    .search-btn i{
+        font-size:18px;
+    }
+
+    .menu-list{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .menu-list li{
+        margin:12px 0;
+    }
+
+    .mega-menu{
+        padding:20px;
+    }
+
+    .mega-menu h4{
+        font-size:22px;
+    }
+
+    .mega-menu ul li a{
+        font-size:16px;
+    }
+
+}
+    .drp{
+        display: flex;
+    }
+    /* =========================
+   DROPDOWN
+========================= */
+
+.dropdown{
+    position:relative;
+    list-style:none;
+}
+
+.dropdown a{
+    text-decoration:none;
+}
+
+
+
+
+
+
+/* DROPDOWN BOX */
+
+.mens-dropdown{
+    position:absolute;
+    top:45px;
+    left:0;
+
+    width:220px;
+    background:white;
+
+    border-radius:12px;
+
+    padding:18px 0;
+
+    box-shadow:0 10px 30px rgba(0,0,0,0.12);
+
+    opacity:0;
+    visibility:hidden;
+
+    transform:translateY(15px);
+
+    transition:0.4s;
+
+    z-index:999;
+}
+
+
+
+
+
+
+/* SHOW DROPDOWN */
+
+.dropdown:hover .mens-dropdown{
+    opacity:1;
+    visibility:visible;
+    transform:translateY(0);
+}
+
+
+
+
+
+
+/* ITEMS */
+
+.mens-dropdown li{
+    list-style:none;
+}
+
+.mens-dropdown li a{
+    display:block;
+
+    padding:12px 25px;
+
+    color:#555;
+
+    font-size:17px;
+
+    transition:0.3s;
+}
+
+.mens-dropdown li a:hover{
+    background:#fff4f6;
+    color:#ff7f96;
+    padding-left:35px;
+}
+
+/* PERFUME DROPDOWN */
+
+.perfume-dropdown-item{
+    position: relative;
+}
+
+.perfume-dropdown-menu{
+    position: absolute;
+
+    top: 45px;
+    left: 0;
+
+    width: 220px;
+
+    background: #fff;
+
+    border-radius: 12px;
+
+    padding: 15px 0;
+
+    list-style: none;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+
+    z-index: 9999;
+
+    opacity: 0;
+    visibility: hidden;
+
+    transform: translateY(10px);
+
+    transition: 0.3s ease;
+}
+
+/* SHOW ONLY ON HOVER */
+
+.perfume-dropdown-item:hover .perfume-dropdown-menu{
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.perfume-dropdown-menu li{
+    padding: 10px 25px;
+}
+
+.perfume-dropdown-menu li a{
+    text-decoration: none;
+
+    color: #666;
+
+    font-size: 17px;
+
+    transition: 0.3s;
+}
+
+.perfume-dropdown-menu li a:hover{
+    color: #ff6b81;
+    padding-left: 5px;
+}
+
+/* JEWELLERY DROPDOWN */
+
+.jewellery-dropdown-item{
+    position: relative;
+}
+
+.jewellery-dropdown-menu{
+    position: absolute;
+
+    top: 45px;
+    left: 0;
+
+    width: 220px;
+
+    background: #fff;
+
+    border-radius: 12px;
+
+    padding: 15px 0;
+
+    list-style: none;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+
+    z-index: 9999;
+
+    opacity: 0;
+    visibility: hidden;
+
+    transform: translateY(10px);
+
+    transition: 0.3s ease;
+}
+
+.jewellery-dropdown-item:hover .jewellery-dropdown-menu{
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.jewellery-dropdown-menu li{
+    padding: 10px 25px;
+}
+
+.jewellery-dropdown-menu li a{
+    text-decoration: none;
+
+    color: #666;
+
+    font-size: 17px;
+
+    transition: 0.3s;
+}
+
+.jewellery-dropdown-menu li a:hover{
+    color: #ff6b81;
+    padding-left: 5px;
+}
+/* WOMEN DROPDOWN */
+
+.dropdown-menu-custom{
+    position: relative;
+}
+
+.custom-dropdown{
+    position: absolute;
+    top: 45px;
+    left: 0;
+
+    width: 220px;
+
+    background: #fff;
+
+    padding: 15px 0;
+
+    border-radius: 12px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+
+    list-style: none;
+
+    opacity: 0;
+    visibility: hidden;
+
+    transform: translateY(10px);
+
+    transition: 0.3s ease;
+
+    z-index: 999;
+}
+.menu-list a:hover{
+  color: #ff6b81;
+  text-decoration: underline;
+}
+.dropdown-menu-custom:hover .custom-dropdown{
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.custom-dropdown li{
+    padding: 10px 20px;
+}
+
+.custom-dropdown li a{
+    text-decoration: none;
+
+    color: #555;
+
+    font-size: 17px;
+
+    transition: 0.3s;
+}
+
+.custom-dropdown li a:hover{
+    color: #ff6b81;
+    padding-left: 5px;
+}
+
+/* =========================
+   DROPDOWN RESPONSIVE
+========================= */
+
+@media(max-width:991px){
+
+    .drp{
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .menu-list{
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px;
+    }
+
+    .menu-list li{
+        width: 100%;
+        margin-bottom: 15px;
+    }
+
+
+
+
+
+
+    /* ALL DROPDOWNS */
+
+    .mens-dropdown,
+    .perfume-dropdown-menu,
+    .jewellery-dropdown-menu,
+    .custom-dropdown{
+
+        position: static;
+
+        width: 100%;
+
+        opacity: 1;
+        visibility: visible;
+
+        transform: none;
+
+        display: none;
+
+        margin-top: 10px;
+
+        box-shadow: none;
+
+        border: 1px solid #eee;
+
+        border-radius: 8px;
+
+        padding: 10px 0;
+    }
+
+
+
+
+
+
+    /* SHOW ON CLICK/HOVER */
+
+    .dropdown:hover .mens-dropdown,
+    .perfume-dropdown-item:hover .perfume-dropdown-menu,
+    .jewellery-dropdown-item:hover .jewellery-dropdown-menu,
+    .dropdown-menu-custom:hover .custom-dropdown{
+
+        display: block;
+    }
+
+
+
+
+
+
+    /* LINKS */
+
+    .mens-dropdown li a,
+    .perfume-dropdown-menu li a,
+    .jewellery-dropdown-menu li a,
+    .custom-dropdown li a{
+
+        font-size: 16px;
+
+        padding: 12px 20px;
+    }
+
+}
+
+
+
+
+
+/* MOBILE */
+
+@media(max-width:576px){
+
+    .menu-list{
+        padding: 15px;
+    }
+
+    .menu-list li a{
+        font-size: 16px;
+    }
+
+    .mens-dropdown li a,
+    .perfume-dropdown-menu li a,
+    .jewellery-dropdown-menu li a,
+    .custom-dropdown li a{
+
+        font-size: 15px;
+        padding: 10px 15px;
+    }
+
+}
+</style>
+<body>
+
+<!-- TOP HEADER -->
+
+<div class="top-header">
+    <div class="container d-flex justify-content-between align-items-center">
+
+        <!-- Social Icons -->
+
+        <div class="social-icons">
+            <i class="bi bi-facebook"></i>
+            <i class="bi bi-twitter"></i>
+            <i class="bi bi-instagram"></i>
+            <i class="bi bi-linkedin"></i>
+        </div>
+
+        <!-- Offer -->
+
+        <div class="offer-text">
+            FREE SHIPPING THIS WEEK ORDER OVER - $55
+        </div>
+
+        <!-- Language -->
+
+        <div class="language-section">
+            USD $
+            ENGLISH
+        </div>
+
+    </div>
+</div>
+
+
+<!-- MAIN NAVBAR -->
+
+<div class="main-navbar">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <!-- Logo -->
+
+            <div class="col-lg-3">
+                <h1 class="logo">The Mart</h1>
+            </div>
+
+            <!-- Search -->
+
+            <div class="col-lg-6">
+
+                <!-- <div class="search-box">
+
+                    <input type="text"
+                    placeholder="Enter your product name......."
+                    class="form-control search-input">
+
+                    <button class="search-btn">
+                        <i class="bi bi-search"></i>
+                    </button>
+
+                </div> -->
+                <form
+method="GET"
+action="{% url 'search_page' %}"
+class="search-box">
+
+    <input
+    type="text"
+    name="q"
+    placeholder="Enter your product name......."
+    class="form-control search-input">
+
+    <button class="search-btn">
+
+        <i class="bi bi-search"></i>
+
+    </button>
+
+</form>
+
+            </div>
+
+            <!-- Icons -->
+
+            <div class="col-lg-3 text-end">
+
+                <div class="nav-icons">
+
+                    <!-- User -->
+
+                    <a href="#">
+                        <i class="bi bi-person"></i>
+                    </a>
+
+                    <!-- Wishlist -->
+
+                    <a href="{% url 'wishlist' %}">
+                        <i class="bi bi-heart"></i>
+                       <span class="count">{{ wishlist_count }}</span>
+                    </a>
+
+                    
+
+                    <!-- Cart -->
+
+                   <a href="{% url 'cart' %}">
+
+    <i class="bi bi-bag"></i>
+
+    <span class="count">
+
+        {{ cart_count }}
+
+    </span>
+
+</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- MENU -->
+
+<div class="menu-bar">
+
+    <div class="container">
+
+        <ul class="menu-list">
+
+            <!-- <li><a href="#">HOME</a></li> -->
+             <li>
+    <a href="{% url 'home' %}">
+        HOME
+    </a>
+</li>
+            <!-- <li><a href="#">CATEGORIES</a></li> -->
+
+            <li class="mega-parent">
+
+    <a href="#">CATEGORIES</a>
+
+    <!-- MEGA MENU START -->
+
+    <div class="mega-menu">
+
+        <div class="row">
+
+            <!-- Electronics -->
+
+            <div class="col-lg-4">
+
+                <h4>Electronics</h4>
+
+                <div class="mega-border"></div>
+                <div class="drp">
+                    <div class="drp1">
+                <ul>
+
+                    <li>
+                        <a href="{% url 'laptop_products' %}">
+                            Desktop
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="{% url 'laptop_products' %}">
+                            Laptop
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#">
+                            Mobile Phone
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#">
+                            Tablet
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#">
+                            Headphone
+                        </a>
+                    </li>
+
+                </ul>
+                    </div>
+                <div class="drp1">
+
+       <ul>
+
+                    <li>
+                        <a href="#">
+                            Smart Watch
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#">
+                           Smart TV
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#">
+                            Key Board
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#">
+                            Mouse
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#">
+                            Camera
+                        </a>
+                    </li>
+
+                </ul>
+                </div>
+                </div>
+
+
+                <!-- IMAGE -->
+
+                <div class="mega-image">
+
+                    <img src="{% static 'images/headphone.jpg' %}"
+                    alt="">
+
+                </div>
+
+            </div>
+
+
+            <!-- MEN -->
+
+            <div class="col-lg-4">
+
+                <h4>Men's</h4>
+
+                <div class="mega-border"></div>
+
+                <ul>
+
+                    <li><a href="#">Formal</a></li>
+                    <li><a href="#">Casual</a></li>
+                    <li><a href="#">Sports</a></li>
+                    <li><a href="#">Jacket</a></li>
+                    <li><a href="#">Sunglasses</a></li>
+
+                </ul>
+
+                <!-- IMAGE -->
+
+                <div class="mega-image">
+
+                    <img src="{% static 'images/men.jpg' %}"
+                    alt="">
+
+                </div>
+
+            </div>
+
+
+            <!-- WOMEN -->
+
+            <div class="col-lg-4">
+
+                <h4>Women's</h4>
+
+                <div class="mega-border"></div>
+
+                <ul>
+
+                    <li><a href="#">Formal</a></li>
+                    <li><a href="#">Casual</a></li>
+                    <li><a href="#">Perfume</a></li>
+                    <li><a href="#">Cosmetics</a></li>
+                    <li><a href="#">Bags</a></li>
+
+                </ul>
+
+                <!-- IMAGE -->
+
+                <div class="mega-image">
+
+                    <img src="{% static 'images/women.jpg' %}"
+                    alt="">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- MEGA MENU END -->
+
+</li>
+            <!-- <li><a href="#">MEN'S</a></li> -->
+             <!-- MEN DROPDOWN -->
+
+<li class="nav-item dropdown">
+
+    <a href="#">MEN'S</a>
+
+    <ul class="mens-dropdown">
+
+        <li>
+            <a href="{% url 'shirt_page' %}">
+                Shirt
+            </a>
+        </li>
+
+        <li>
+            <a href="{% url 'shorts_page' %}">
+                Shorts & Jeans
+            </a>
+        </li>
+
+        <li>
+            <a href="{% url 'shoes_page' %}">
+                Shoes
+            </a>
+        </li>
+
+        <li>
+            <a href="{% url 'wallet_page' %}">
+                Wallet
+            </a>
+        </li>
+
+    </ul>
+
+</li>
+            <!-- <li><a href="#">WOMEN'S</a></li> -->
+
+            <li class="nav-item dropdown-menu-custom">
+
+    <a href="#" class="nav-link">
+        WOMEN'S
+    </a>
+
+    <ul class="custom-dropdown">
+
+        <li>
+            <a href="{% url 'women_page' %}">
+                Dress & Frock
+            </a>
+        </li>
+
+        <li>
+            <a href="#">
+                Earrings
+            </a>
+        </li>
+
+        <li>
+            <a href="#">
+                Necklace
+            </a>
+        </li>
+
+        <li>
+            <a href="#">
+                Makeup Kit
+            </a>
+        </li>
+
+    </ul>
+
+</li>
+            <!-- <li><a href="#">PERFUME</a></li> -->
+             <li class="nav-item perfume-dropdown-item">
+
+    <a href="#" class="nav-link">
+        PERFUME
+    </a>
+
+    <ul class="perfume-dropdown-menu">
+
+        <li>
+    <a href="{% url 'perfume_page' %}">
+        Clothes Perfume
+    </a>
+</li>
+
+        <li>
+            <a href="#">
+                Deodorant
+            </a>
+        </li>
+
+        <li>
+            <a href="#">
+                Flower Fragrance
+            </a>
+        </li>
+
+        <li>
+            <a href="#">
+                Air Freshener
+            </a>
+        </li>
+
+    </ul>
+
+</li>
+            <!-- <li><a href="#">JEWELLERY</a></li> -->
+             <li class="nav-item jewellery-dropdown-item">
+
+    <a href="#" class="nav-link">
+        JEWELLERY
+    </a>
+
+    <ul class="jewellery-dropdown-menu">
+
+        <li>
+            <a href="{% url 'jewellery_page' %}">
+                Earrings
+            </a>
+        </li>
+
+        <li>
+            <a href="#">
+                Necklace
+            </a>
+        </li>
+
+        <li>
+            <a href="#">
+                Couple Rings
+            </a>
+        </li>
+
+        <li>
+            <a href="#">
+                Bangles
+            </a>
+        </li>
+
+    </ul>
+
+</li>
+            <li><a href="#">BLOG</a></li>
+            <li><a href="#">HOT OFFERS</a></li>
+
+        </ul>
+
+    </div>
+
+</div>
+
+
+<!-- PAGE CONTENT -->
+
+{% block content %}
+
+{% endblock %}
+
+
+<!-- FOOTER -->
+
+<footer class="footer-section">
+
+    <div class="container">
+
+        <!-- Brand Directory -->
+
+        <div class="brand-directory">
+
+            <h5>BRAND DIRECTORY</h5>
+
+            <p>
+                FASHION :
+                T-Shirt | Shirt | Shorts & Jeans | Jackets
+            </p>
+
+            <p>
+                FOOTWEAR :
+                Sport | Casual | Boots
+            </p>
+
+            <p>
+                JEWELLERY :
+                Necklace | Earrings | Bangles
+            </p>
+
+        </div>
+
+        <hr>
+
+        <!-- Footer Columns -->
+
+        <div class="row footer-columns">
+
+            <div class="col-lg-3">
+                <h4>POPULAR CATEGORIES</h4>
+
+                <ul>
+                    <li>Fashion</li>
+                    <li>Electronic</li>
+                    <li>Cosmetic</li>
+                    <li>Health</li>
+                </ul>
+            </div>
+
+            <div class="col-lg-3">
+                <h4>PRODUCTS</h4>
+
+                <ul>
+                    <li>Prices Drop</li>
+                    <li>New Products</li>
+                    <li>Best Sales</li>
+                </ul>
+            </div>
+
+            <div class="col-lg-3">
+                <h4>OUR COMPANY</h4>
+
+                <ul>
+                    <li>Delivery</li>
+                    <li>Terms & Conditions</li>
+                    <li>About Us</li>
+                </ul>
+            </div>
+
+            <div class="col-lg-3">
+                <h4>CONTACT</h4>
+
+                <ul>
+                    <li>New York, USA</li>
+                    <li>032 454-3256</li>
+                    <li>example@gmail.com</li>
+                </ul>
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+<!-- NEWSLETTER MODAL -->
+
+<div class="modal fade"
+id="newsletterModal"
+tabindex="-1"
+aria-hidden="true">
+
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+
+        <div class="modal-content newsletter-modal">
+
+            <button type="button"
+            class="btn-close close-btn"
+            data-bs-dismiss="modal"></button>
+
+            <div class="row g-0">
+
+                <!-- LEFT IMAGE -->
+
+                <div class="col-lg-6">
+
+                    <img src="{% static 'images/newsletter.jpg' %}"
+                    class="img-fluid newsletter-img"
+                    alt="newsletter">
+
+                </div>
+
+                <!-- RIGHT CONTENT -->
+
+                <div class="col-lg-6 d-flex align-items-center">
+
+                    <div class="newsletter-content">
+
+                        <h2>Subscribe Newsletter</h2>
+
+                        <p>
+                            Subscribe the TheMart to get
+                            latest products and discount update.
+                        </p>
+
+                       <form id="newsletterForm">
+
+    <input type="email"
+    id="newsletterEmail"
+    class="form-control newsletter-input"
+    placeholder="Enter your email"
+    required>
+
+    <button type="submit"
+    class="btn subscribe-btn">
+        SUBSCRIBE
+    </button>
+
+</form>
+
+<p id="successMessage"
+style="display:none;
+color:green;
+margin-top:15px;
+font-weight:bold;">
+
+    Subscribed Successfully ✅
+
+</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    // CHECK SUBSCRIPTION STATUS
+
+    let subscribed =
+    localStorage.getItem("newsletterSubscribed");
+
+
+    // SHOW MODAL ONLY IF NOT SUBSCRIBED
+
+    if(!subscribed){
+
+        let newsletterModal =
+        new bootstrap.Modal(
+            document.getElementById('newsletterModal')
+        );
+
+        newsletterModal.show();
+
+    }
+
+
+    // FORM SUBMIT
+
+    const form =
+    document.getElementById("newsletterForm");
+
+    form.addEventListener("submit", function(event){
+
+        event.preventDefault();
+
+        // SHOW SUCCESS MESSAGE
+
+        document.getElementById("successMessage")
+        .style.display = "block";
+
+        // SAVE STATUS
+
+        localStorage.setItem(
+            "newsletterSubscribed",
+            "true"
+        );
+
+        // CLEAR INPUT
+
+        document.getElementById("newsletterEmail")
+        .value = "";
+
+        // CLOSE MODAL AFTER 2 SECONDS
+
+        setTimeout(function(){
+
+            let modal =
+            bootstrap.Modal.getInstance(
+                document.getElementById('newsletterModal')
+            );
+
+            modal.hide();
+
+        }, 2000);
+
+    });
+
+});
+
+
+
+let countdownDate =
+new Date().getTime() + (2 * 24 * 60 * 60 * 1000);
+
+let timer = setInterval(function(){
+
+    let now = new Date().getTime();
+
+    let distance = countdownDate - now;
+
+    let days =
+    Math.floor(distance / (1000 * 60 * 60 * 24));
+
+    let hours =
+    Math.floor((distance % (1000 * 60 * 60 * 24))
+    / (1000 * 60 * 60));
+
+    let minutes =
+    Math.floor((distance % (1000 * 60 * 60))
+    / (1000 * 60));
+
+    let seconds =
+    Math.floor((distance % (1000 * 60))
+    / 1000);
+
+    document.getElementById("days").innerHTML =
+    String(days).padStart(2,'0');
+
+    document.getElementById("hours").innerHTML =
+    String(hours).padStart(2,'0');
+
+    document.getElementById("minutes").innerHTML =
+    String(minutes).padStart(2,'0');
+
+    document.getElementById("seconds").innerHTML =
+    String(seconds).padStart(2,'0');
+
+},1000);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+let dealCountdown =
+new Date().getTime() + (2 * 24 * 60 * 60 * 1000);
+
+let dealTimer = setInterval(function(){
+
+    let now = new Date().getTime();
+
+    let distance = dealCountdown - now;
+
+    let days = Math.floor(
+        distance / (1000 * 60 * 60 * 24)
+    );
+
+    let hours = Math.floor(
+        (distance % (1000 * 60 * 60 * 24))
+        / (1000 * 60 * 60)
+    );
+
+    let minutes = Math.floor(
+        (distance % (1000 * 60 * 60))
+        / (1000 * 60)
+    );
+
+    let seconds = Math.floor(
+        (distance % (1000 * 60))
+        / 1000
+    );
+
+    document.getElementById("days").innerHTML = days;
+
+    document.getElementById("hours").innerHTML = hours;
+
+    document.getElementById("minutes").innerHTML = minutes;
+
+    document.getElementById("seconds").innerHTML = seconds;
+
+}, 1000);
+</script>
+
+<!-- Bootstrap JS -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

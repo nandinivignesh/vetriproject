@@ -1,0 +1,5412 @@
+<style>
+    .laptop-page{
+    padding:40px 0;
+    background:#fff;
+}
+
+.laptop-container{
+    width:90%;
+    margin:auto;
+    display:grid;
+    grid-template-columns:220px 1fr 330px;
+    gap:30px;
+}
+
+
+
+/* LEFT */
+
+.left-sidebar h3{
+    color:red;
+    margin-bottom:30px;
+}
+
+.left-sidebar ul{
+    list-style:none;
+    padding:0;
+}
+
+.left-sidebar ul li{
+    margin-bottom:20px;
+    font-size:22px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.left-sidebar ul li:hover{
+    color:#ff6b81;
+}
+
+
+
+/* MAIN BANNER */
+
+.main-banner{
+    position:relative;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.main-banner img{
+    width:100%;
+    height:500px;
+    object-fit:cover;
+}
+
+.banner-content{
+    position:absolute;
+    top:70px;
+    left:160px;
+    color:white;
+}
+
+.banner-content h1{
+    font-size:65px;
+    line-height:1.2;
+}
+
+.banner-content span{
+    font-weight:300;
+}
+
+.banner-content p{
+    margin:30px 0;
+    line-height:1.8;
+    font-size:20px;
+}
+
+.banner-content a{
+    background:white;
+    color:black;
+    padding:15px 35px;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+
+
+/* SMALL BANNERS */
+
+.small-banners{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+    margin-top:20px;
+}
+
+.small-banner{
+    position:relative;
+    background:#f2f2f2;
+    border-radius:20px;
+    overflow:hidden;
+    height:200px;
+}
+
+.small-banner img{
+    width:100%;
+    height:100%;
+    object-fit:contain;
+}
+.small-banner{
+    color: white;
+}
+.small-content{
+    position:absolute;
+    top:30px;
+    left:30px;
+}
+
+.small-content h3{
+    font-size:35px;
+}
+
+.small-content span{
+    color:orange;
+}
+
+.small-content p{
+    margin:15px 0;
+    font-size:22px;
+}
+
+.small-content a{
+    color:black;
+    font-weight:bold;
+}
+
+
+
+/* WATCH */
+
+.watch-card{
+    position:relative;
+    background:#f8f8f8;
+    border-radius:20px;
+    overflow:hidden;
+    height:350px;
+    margin-bottom:20px;
+}
+
+.watch-card img{
+    width:50%;
+    height:100%;
+    object-fit:contain;
+}
+
+.watch-content{
+    position:absolute;
+    top:40px;
+    right:-150px;
+}
+
+.watch-content h2{
+    font-size:25px;
+    margin:20px 0;
+    width: 50%;
+}
+
+.watch-content a{
+    background:#333;
+    color:white;
+    padding:12px 25px;
+    border-radius:10px;
+    text-decoration:none;
+}
+
+
+
+/* CAMERA */
+
+.camera-card{
+    position:relative;
+    background:#1f2028;
+    border-radius:20px;
+    overflow:hidden;
+    height:320px;
+    color:white;
+}
+
+.camera-card img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.camera-content{
+    position:absolute;
+    top:30px;
+    left:30px;
+    color: blue;
+}
+
+.camera-content h2{
+    font-size:38px;
+    line-height:1.3;
+}
+
+.camera-content span{
+    color:#ff6b81;
+    font-size:50px;
+}
+
+
+
+/* BRANDS */
+
+.brands-section{
+    width:90%;
+    /* margin:80px auto; */
+    margin: 10px;
+}
+
+.brands-header,
+.category-header{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:40px;
+}
+
+.brands-container{
+    display:grid;
+    /* grid-template-columns:repeat(5,1fr); */
+    gap:40px;
+    align-items:center;
+}
+
+.brands-container img{
+    width:100%;
+    height: 400px;
+    object-fit:contain;
+}
+
+
+
+/* CATEGORIES */
+
+.top-categories{
+    width:50%;
+    margin:auto;
+    padding-bottom:80px;
+    margin: 10px;
+}
+.category-container{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+     gap:20px; 
+     width: 50px;
+    height: 50px;
+} 
+
+
+
+.category-card{
+    text-align:center;
+    display: flex;
+    flex-direction: column;
+}
+
+.category-card img{
+    width:80px;
+    height:80px;
+    object-fit:contain;
+    transition:0.4s;
+}
+
+.category-card:hover img{
+    transform:scale(1.1);
+}
+
+.category-card h3{
+    margin-top:20px;
+    font-size:28px;
+}
+.section1{
+    display: flex;
+}
+
+.dealx-section{
+    width:90%;
+    margin:60px auto;
+}
+
+
+
+/* HEADER */
+
+.dealx-header{
+    background:#ff8ea1;
+    color:white;
+    padding:25px 35px;
+    border-radius:15px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:40px;
+}
+
+.dealx-header h2{
+    font-size:35px;
+    font-weight:700;
+}
+
+.dealx-header span{
+    font-size:22px;
+    text-align:center;
+    line-height:1.3;
+}
+
+
+
+/* MAIN CONTAINER */
+
+.dealx-container{
+    display:grid;
+    grid-template-columns:80px 350px 1fr 320px;
+    gap:30px;
+    align-items:start;
+}
+
+
+
+/* THUMBNAILS */
+
+.dealx-thumbnails{
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+}
+
+.dealx-thumbnails img{
+    width:60px;
+    height:100px;
+    object-fit:contain;
+    cursor:pointer;
+}
+
+
+
+/* MAIN IMAGE */
+
+.dealx-main-image{
+    position:relative;
+}
+
+.dealx-main-image img{
+    width:100%;
+    height:500px;
+    object-fit:contain;
+}
+
+
+
+/* SAVE BADGE */
+
+.dealx-save-badge{
+    position:absolute;
+    top:30px;
+    left:10px;
+    background:#ff8ea1;
+    color:white;
+    padding:15px 20px;
+    border-radius:15px;
+    font-size:22px;
+    z-index:10;
+}
+
+.dealx-save-badge span{
+    font-size:35px;
+    font-weight:bold;
+}
+
+
+
+/* DETAILS */
+
+.dealx-details small{
+    color:#999;
+    font-size:18px;
+}
+
+.dealx-details h2{
+    font-size:40px;
+    margin:15px 0;
+    line-height:1.4;
+}
+
+.dealx-price{
+    margin:20px 0;
+}
+
+.dealx-new-price{
+    color:#ff4d4d;
+    font-size:50px;
+    font-weight:bold;
+    margin-right:10px;
+}
+
+.dealx-price del{
+    color:#888;
+    font-size:30px;
+}
+
+.dealx-details ul{
+    margin:30px 0;
+    padding-left:20px;
+}
+
+.dealx-details ul li{
+    margin-bottom:15px;
+    font-size:22px;
+    color:#444;
+}
+
+
+
+/* TAGS */
+
+.dealx-tags{
+    display:flex;
+    gap:15px;
+    margin-bottom:40px;
+}
+
+.dealx-tags span{
+    background:#fff3f5;
+    color:#ff8ea1;
+    padding:12px 18px;
+    border-radius:10px;
+    font-size:18px;
+    font-weight:600;
+}
+
+
+
+/* TIMER */
+
+.dealx-timer-area{
+    display:flex;
+    align-items:center;
+    gap:20px;
+    margin-bottom:40px;
+}
+
+.dealx-timer-text h4{
+    font-size:22px;
+    line-height:1.6;
+}
+
+.dealx-timer-box{
+    width:90px;
+    height:110px;
+    background:#f3f3f3;
+    border-radius:15px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+.dealx-timer-box h3{
+    font-size:40px;
+    margin-bottom:5px;
+}
+
+.dealx-timer-box p{
+    font-size:20px;
+    color:#777;
+}
+
+
+
+/* PROGRESS */
+
+.dealx-progress{
+    width:100%;
+    height:12px;
+    background:#eee;
+    border-radius:20px;
+    overflow:hidden;
+    margin-bottom:15px;
+}
+
+.dealx-progress-fill{
+    width:40%;
+    height:100%;
+    background:#ff8ea1;
+    border-radius:20px;
+}
+
+.dealx-sold{
+    font-size:22px;
+}
+
+
+
+/* RIGHT ADS */
+
+.dealx-right-ads{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.dealx-ad-card{
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.dealx-ad-card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    transition:0.4s;
+}
+
+.dealx-ad-card:hover img{
+    transform:scale(1.05);
+}
+
+
+
+/* GREEN BANNER */
+
+.dealx-green-banner{
+    margin-top:50px;
+    background:#19c819;
+    color:white;
+    padding:35px;
+    border-radius:20px;
+    font-size:28px;
+    text-align:center;
+}
+
+.dealx-green-banner span{
+    color:yellow;
+    font-weight:bold;
+}
+
+.dealx-green-banner a{
+    color:white;
+    text-decoration:underline;
+}
+
+.techx-best-seller-section{
+    width:90%;
+    margin:80px auto;
+}
+
+
+
+/* HEADER */
+
+.techx-best-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:50px;
+}
+
+.techx-best-tabs{
+    display:flex;
+    gap:60px;
+}
+
+.techx-best-tabs h2{
+    font-size:40px;
+    color:#888;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.techx-best-tabs h2.active{
+    color:black;
+    font-weight:700;
+}
+
+.techx-best-header a{
+    text-decoration:none;
+    color:#777;
+    font-size:24px;
+}
+
+
+
+/* PRODUCTS */
+
+.techx-best-products{
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:40px;
+}
+
+
+
+/* CARD */
+
+.techx-best-card{
+    position:relative;
+}
+
+
+
+/* TOP CIRCLE */
+
+.techx-circle{
+    width:60px;
+    height:60px;
+    background:#e7e9ef;
+    border-radius:50%;
+    margin:0 auto 20px;
+}
+
+
+
+/* SALE BADGE */
+
+.techx-sale-badge{
+    position:absolute;
+    top:90px;
+    left:0;
+    background:#ff8ea1;
+    color:white;
+    padding:10px 10px;
+    border-radius:12px;
+    font-size:18px;
+    z-index:10;
+}
+
+.techx-sale-badge span{
+    font-size:18px;
+    font-weight:bold;
+}
+
+
+
+/* PRODUCT IMAGE */
+
+.techx-best-card img{
+    width:100%;
+    height:250px;
+    object-fit:contain;
+    transition:0.4s;
+}
+
+.techx-best-card:hover img{
+    transform:scale(1.08);
+}
+
+
+
+/* SMALL COUNT */
+
+.techx-best-card small{
+    display:block;
+    text-align:center;
+    color:#777;
+    margin:20px 0;
+    font-size:20px;
+}
+
+
+
+/* TITLE */
+
+.techx-best-card h3{
+    font-size:28px;
+    line-height:1.5;
+    margin-bottom:25px;
+    font-weight:600;
+}
+
+
+
+/* PRICE */
+
+.techx-price{
+    margin-bottom:25px;
+}
+
+.techx-price span{
+    color:#ff4d4d;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.techx-price del{
+    color:#888;
+    font-size:20px;
+    margin-left:8px;
+}
+
+
+
+/* TAGS */
+
+.techx-tags{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    margin-bottom:20px;
+}
+
+.techx-tags span{
+    background:#fff3f5;
+    color:#ff8ea1;
+    padding:8px 15px;
+    border-radius:8px;
+    font-size:16px;
+    font-weight:600;
+}
+
+
+
+/* STOCK */
+
+.techx-stock{
+    font-size:24px;
+    color:#333;
+}
+
+.techx-outstock{
+    font-size:24px;
+    color:black;
+}
+
+
+
+/* COLORS */
+
+.techx-colors{
+    display:flex;
+    gap:15px;
+    margin-top:20px;
+}
+
+.techx-colors img{
+    width:55px;
+    height:55px;
+    border:2px solid #ddd;
+    border-radius:10px;
+    padding:5px;
+    cursor:pointer;
+}
+
+.brandx-new-section{
+    width:90%;
+    margin:100px auto;
+}
+
+
+
+/* HEADER */
+
+.brandx-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:50px;
+}
+
+.brandx-header h2{
+    font-size:42px;
+    font-weight:700;
+    color:#111;
+}
+
+
+
+/* SLIDER BUTTONS */
+
+.brandx-slider-buttons{
+    display:flex;
+    gap:15px;
+}
+
+.brandx-slider-buttons button{
+    width:45px;
+    height:45px;
+    border:none;
+    background:#f1f1f5;
+    border-radius:50%;
+    font-size:24px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.brandx-slider-buttons button:hover{
+    background:black;
+    color:white;
+}
+
+
+
+/* CARD CONTAINER */
+
+.brandx-card-container{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:30px;
+}
+
+
+
+/* CARD */
+
+.brandx-card{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+
+
+/* IMAGE */
+
+.brandx-image{
+    overflow:hidden;
+    border-radius:20px;
+}
+
+.brandx-image img{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+    transition:0.5s;
+}
+
+.brandx-card:hover .brandx-image img{
+    transform:scale(1.08);
+}
+
+
+
+/* CONTENT */
+
+.brandx-content{
+    padding-top:25px;
+}
+
+.brandx-content h3{
+    font-size:24px;
+    line-height:1.4;
+    margin-bottom:18px;
+    color:#111;
+    font-weight:700;
+}
+
+.brandx-content p{
+    color:#777;
+    font-size:18px;
+    line-height:1.7;
+    margin-bottom:30px;
+}
+
+
+
+/* BUTTON */
+
+.brandx-content a{
+    display:inline-block;
+    padding:16px 38px;
+    border:2px solid #ff8ea1;
+    border-radius:12px;
+    text-decoration:none;
+    color:#ff8ea1;
+    font-size:18px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.brandx-content a:hover{
+    background:#ff8ea1;
+    color:white;
+}
+/* =========================
+   LAPZONE SECTION
+========================= */
+
+.lapzone-section{
+    width:90%;
+    margin:120px auto;
+}
+
+
+
+/* HEADER */
+
+.lapzone-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:45px;
+}
+
+.lapzone-header h2{
+    font-size:42px;
+    font-weight:700;
+    color:#111;
+}
+
+.lapzone-header a{
+    text-decoration:none;
+    color:#777;
+    font-size:24px;
+    transition:0.3s;
+}
+
+.lapzone-header a:hover{
+    color:black;
+}
+
+
+
+
+
+/* MAIN GRID */
+
+.lapzone-main-grid{
+    display:grid;
+    grid-template-columns:1.2fr 1fr;
+    gap:45px;
+    align-items:center;
+
+}
+.lapzone-main-grid img{
+    width: 100%;
+}
+
+
+
+
+
+
+/* LEFT BANNER */
+
+.lapzone-banner{
+    background:#1f2129;
+    border-radius:25px;
+    padding:50px;
+    position:relative;
+    overflow:hidden;
+    height:420px;
+    width: 100%;
+}
+
+.lapzone-banner-content{
+    position:relative;
+    z-index:2;
+}
+
+.lapzone-banner-content h1{
+    color:white;
+    font-size:64px;
+    line-height:1.2;
+    font-weight:700;
+    margin-bottom:10px;
+}
+
+.lapzone-banner-content h3{
+    color:#d7d7d7;
+    font-size:52px;
+    font-weight:400;
+    margin-bottom:40px;
+}
+
+.lapzone-banner-content p{
+    color:white;
+    font-size:28px;
+}
+
+.lapzone-banner-content span{
+    color:#ff5d6e;
+}
+
+
+
+/* BANNER IMAGE */
+
+.lapzone-banner img{
+    position:absolute;
+    right:0;
+    bottom:0;
+    width:100%;
+    transition:0.5s;
+}
+
+.lapzone-banner:hover img{
+    transform:scale(1.05);
+}
+
+
+
+
+
+
+
+/* RIGHT GRID */
+
+.lapzone-category-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:45px 50px;
+}
+
+
+
+
+
+
+/* CATEGORY ITEM */
+
+.lapzone-category-item{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-radius:18px;
+    transition:0.3s;
+    cursor:pointer;
+}
+
+.lapzone-category-item:hover{
+    transform:translateY(-5px);
+}
+
+.lapzone-category-item h4{
+    font-size:14px;
+    font-weight:700;
+    color:#111;
+    margin-bottom:8px;
+}
+
+.lapzone-category-item p{
+    color:#888;
+    font-size:24px;
+}
+
+.lapzone-category-item img{
+    width:90px;
+    transition:0.4s;
+}
+
+.lapzone-category-item:hover img{
+    transform:scale(1.1);
+}
+/* =========================
+   MOBZONE SECTION
+========================= */
+
+.mobzone-section{
+    width:90%;
+    margin:100px auto;
+}
+
+
+
+/* HEADER */
+
+.mobzone-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:45px;
+}
+
+.mobzone-top h2{
+    font-size:40px;
+    font-weight:700;
+    color:#111;
+}
+
+.mobzone-top a{
+    text-decoration:none;
+    color:#777;
+    font-size:22px;
+}
+
+.mobzone-top a:hover{
+    color:black;
+}
+
+
+
+
+
+
+/* BANNER GRID */
+
+.mobzone-banner-grid{
+    display:grid;
+    grid-template-columns:1.2fr 1fr;
+    gap:50px;
+    align-items:center;
+}
+
+
+
+
+
+
+/* LEFT BANNER */
+
+.mobzone-banner{
+    background:linear-gradient(
+        90deg,
+        #d9dde7,
+        #ece1d5
+    );
+
+    border-radius:22px;
+    overflow:hidden;
+    position:relative;
+    height:360px;
+    padding:45px;
+}
+
+.mobzone-banner-content{
+    position:relative;
+    z-index:2;
+}
+
+.mobzone-banner-content h1{
+    font-size:54px;
+    line-height:1.2;
+    margin-bottom:25px;
+    color:#111;
+}
+
+.mobzone-banner-content p{
+    color:#666;
+    font-size:22px;
+    margin-bottom:35px;
+}
+
+.mobzone-banner-content a{
+    display:inline-block;
+    background:#1c1c1c;
+    color:white;
+    padding:16px 34px;
+    border-radius:12px;
+    text-decoration:none;
+    font-size:18px;
+}
+
+.mobzone-banner img{
+    position:absolute;
+    right:0;
+    bottom:0;
+    width:60%;
+    transition:0.4s;
+}
+
+.mobzone-banner:hover img{
+    transform:scale(1.05);
+}
+
+
+
+
+
+
+
+
+/* CATEGORY */
+
+.mobzone-category-box{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:40px 30px;
+}
+
+.mobzone-category-item{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    cursor:pointer;
+}
+
+.mobzone-category-item h4{
+    font-size:26px;
+    margin-bottom:6px;
+}
+
+.mobzone-category-item p{
+    color:#777;
+    font-size:20px;
+}
+
+.mobzone-category-item img{
+    width:58px;
+    transition:0.4s;
+}
+
+.mobzone-category-item:hover img{
+    transform:scale(1.1);
+}
+
+
+
+
+
+
+
+/* LINE */
+
+.mobzone-line{
+    width:100%;
+    height:2px;
+    background:#ececec;
+    margin:55px 0;
+}
+
+/* =========================
+   MOBZONE SECTION
+========================= */
+
+.mobzone-section{
+    width:90%;
+    margin:100px auto;
+}
+
+
+
+/* HEADER */
+
+.mobzone-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:45px;
+}
+
+.mobzone-top h2{
+    font-size:40px;
+    font-weight:700;
+    color:#111;
+}
+
+.mobzone-top a{
+    text-decoration:none;
+    color:#777;
+    font-size:22px;
+}
+
+.mobzone-top a:hover{
+    color:black;
+}
+
+
+
+
+
+
+/* BANNER GRID */
+
+.mobzone-banner-grid{
+    display:grid;
+    grid-template-columns:1.2fr 1fr;
+    gap:50px;
+    align-items:center;
+}
+
+
+
+
+
+
+/* LEFT BANNER */
+
+.mobzone-banner{
+    background:linear-gradient(
+        90deg,
+        #d9dde7,
+        #ece1d5
+    );
+
+    border-radius:22px;
+    overflow:hidden;
+    position:relative;
+    height:360px;
+    padding:45px;
+}
+
+.mobzone-banner-content{
+    position:relative;
+    z-index:2;
+}
+
+.mobzone-banner-content h1{
+    font-size:54px;
+    line-height:1.2;
+    margin-bottom:25px;
+    color:#111;
+}
+
+.mobzone-banner-content p{
+    color:#666;
+    font-size:22px;
+    margin-bottom:35px;
+}
+
+.mobzone-banner-content a{
+    display:inline-block;
+    background:#1c1c1c;
+    color:white;
+    padding:16px 34px;
+    border-radius:12px;
+    text-decoration:none;
+    font-size:18px;
+}
+
+.mobzone-banner img{
+    position:absolute;
+    right:0;
+    bottom:0;
+    width:60%;
+    transition:0.4s;
+}
+
+.mobzone-banner:hover img{
+    transform:scale(1.05);
+}
+
+
+
+
+
+
+
+
+/* CATEGORY */
+
+.mobzone-category-box{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:40px 30px;
+}
+
+.mobzone-category-item{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    cursor:pointer;
+}
+
+.mobzone-category-item h4{
+    font-size:26px;
+    margin-bottom:6px;
+}
+
+.mobzone-category-item p{
+    color:#777;
+    font-size:20px;
+}
+
+.mobzone-category-item img{
+    width:58px;
+    transition:0.4s;
+}
+
+.mobzone-category-item:hover img{
+    transform:scale(1.1);
+}
+
+
+
+
+
+
+
+/* LINE */
+
+.mobzone-line{
+    width:100%;
+    height:2px;
+    background:#ececec;
+    margin:55px 0;
+}
+
+
+
+
+
+
+
+
+/* PRODUCTS */
+
+.mobzone-products{
+    display:flex;
+    align-items:flex-start;
+    justify-content:space-between;
+    gap:35px;
+}
+
+
+
+
+
+
+/* CARD */
+
+.mobzone-card{
+    width:280px;
+    position:relative;
+}
+
+.mobzone-card:hover .mobzone-product-img{
+    transform:scale(1.08);
+}
+
+.mobzone-circle{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    background:#e7e8ee;
+    margin:0 auto 20px;
+}
+
+.mobzone-product-img{
+    width:170px;
+    height:210px;
+    object-fit:contain;
+    display:block;
+    margin:0 auto 25px;
+    transition:0.4s;
+}
+
+.mobzone-review{
+    text-align:center;
+    color:#777;
+    font-size:20px;
+    margin-bottom:25px;
+}
+
+.mobzone-card h3{
+    font-size:22px;
+    line-height:1.4;
+    margin-bottom:20px;
+    color:#111;
+}
+
+
+
+
+
+
+
+/* PRICE */
+
+.mobzone-price{
+    margin-bottom:20px;
+}
+
+.mobzone-new-price{
+    color:#ff4d4d;
+    font-size:26px;
+    font-weight:700;
+}
+
+.mobzone-old-price{
+    color:#888;
+    text-decoration:line-through;
+    font-size:20px;
+}
+
+.mobzone-main-price{
+    color:#111;
+    font-size:26px;
+    font-weight:700;
+}
+
+
+
+
+
+
+
+
+/* TAG */
+
+.mobzone-tag{
+    display:inline-block;
+    background:#fff2f3;
+    color:#ff7b88;
+    padding:8px 16px;
+    border-radius:8px;
+    font-size:15px;
+    margin-bottom:20px;
+}
+
+.mobzone-dark-tag{
+    display:inline-block;
+    background:#f1f1f1;
+    color:#333;
+    padding:8px 16px;
+    border-radius:8px;
+    font-size:15px;
+    margin-bottom:20px;
+}
+
+.mobzone-tag-flex{
+    display:flex;
+    gap:12px;
+    margin-bottom:15px;
+}
+
+
+
+
+
+
+
+/* STOCK */
+
+.mobzone-stock{
+    color:#222;
+    font-size:22px;
+    margin-bottom:20px;
+}
+
+
+
+
+
+
+
+/* MINI IMAGES */
+
+.mobzone-mini-images{
+    display:flex;
+    gap:12px;
+    margin-top:15px;
+}
+
+.mobzone-mini-images img{
+    width:36px;
+    height:55px;
+    object-fit:contain;
+    border:1px solid #ddd;
+    padding:3px;
+    border-radius:6px;
+}
+
+
+
+
+
+
+
+/* BADGE */
+
+.mobzone-badge{
+    position:absolute;
+    top:40px;
+    left:0;
+    background:#ff8c98;
+    color:white;
+    padding:12px 18px;
+    border-radius:10px;
+    font-size:16px;
+    line-height:1.4;
+}
+
+.mobzone-new-badge{
+    position:absolute;
+    top:40px;
+    left:0;
+    background:#222;
+    color:white;
+    padding:10px 16px;
+    border-radius:8px;
+    font-size:14px;
+}
+
+
+
+
+
+
+
+
+/* ARROWS */
+
+.mobzone-arrow{
+    width:48px;
+    height:120px;
+    background:#f1f1f7;
+    border-radius:14px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    color:#999;
+    font-size:14px;
+    gap:4px;
+    margin-top:120px;
+}
+
+
+/* =========================
+   LAPMART PRODUCTS
+========================= */
+
+.lapmart-products-section{
+    width:90%;
+    margin:100px auto;
+}
+
+
+
+
+
+
+/* PRODUCTS WRAPPER */
+
+.lapmart-products-wrapper{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:35px;
+}
+
+
+
+
+
+
+
+/* PRODUCT CARD */
+
+.lapmart-product-card{
+    width:270px;
+    position:relative;
+}
+
+.lapmart-product-card:hover .lapmart-product-image{
+    transform:scale(1.08);
+}
+
+
+
+
+
+
+/* TOP CIRCLE */
+
+.lapmart-top-circle{
+    width:58px;
+    height:58px;
+    border-radius:50%;
+    background:#e8e9ef;
+    margin:0 auto 20px;
+}
+
+
+
+
+
+
+
+/* IMAGE */
+
+.lapmart-product-image{
+    width:170px;
+    height:210px;
+    object-fit:contain;
+    display:block;
+    margin:0 auto 25px;
+    transition:0.4s;
+}
+
+
+
+
+
+
+
+
+/* REVIEW */
+
+.lapmart-review{
+    text-align:center;
+    color:#777;
+    font-size:18px;
+    margin-bottom:22px;
+}
+
+
+
+
+
+
+
+
+/* TITLE */
+
+.lapmart-product-card h3{
+    font-size:22px;
+    line-height:1.4;
+    color:#111;
+    margin-bottom:22px;
+    font-weight:700;
+}
+
+
+
+
+
+
+
+
+/* PRICE */
+
+.lapmart-price{
+    font-size:26px;
+    font-weight:700;
+    color:#111;
+    margin-bottom:22px;
+}
+
+.lapmart-price-row{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    margin-bottom:22px;
+}
+
+.lapmart-new-price{
+    color:#ff4d4d;
+    font-size:26px;
+    font-weight:700;
+}
+
+.lapmart-old-price{
+    color:#888;
+    text-decoration:line-through;
+    font-size:20px;
+}
+
+
+
+
+
+
+
+
+/* TAG */
+
+.lapmart-tag{
+    display:inline-block;
+    background:#fff1f2;
+    color:#ff7d8d;
+    padding:8px 15px;
+    border-radius:8px;
+    font-size:14px;
+    margin-bottom:20px;
+}
+
+.lapmart-dark-tag{
+    display:inline-block;
+    background:#f2f2f2;
+    color:#222;
+    padding:8px 15px;
+    border-radius:8px;
+    font-size:14px;
+    margin-bottom:20px;
+}
+
+.lapmart-tag-flex{
+    display:flex;
+    gap:10px;
+    margin-bottom:15px;
+}
+
+
+
+
+
+
+
+
+/* STOCK */
+
+.lapmart-stock{
+    font-size:22px;
+    color:#222;
+}
+
+
+
+
+
+
+
+
+/* BADGES */
+
+.lapmart-new-badge{
+    position:absolute;
+    top:0;
+    left:0;
+    background:#222;
+    color:white;
+    padding:10px 16px;
+    border-radius:8px;
+    font-size:14px;
+}
+
+.lapmart-save-badge{
+    position:absolute;
+    top:0;
+    left:0;
+    background:#ff94a0;
+    color:white;
+    padding:12px 16px;
+    border-radius:10px;
+    line-height:1.4;
+    font-size:15px;
+}
+
+
+
+
+
+
+
+
+/* MINI COLORS */
+
+.lapmart-mini-colors{
+    display:flex;
+    gap:10px;
+    margin-top:18px;
+}
+
+.lapmart-mini-colors img{
+    width:38px;
+    height:38px;
+    object-fit:cover;
+    border-radius:6px;
+    border:1px solid #ddd;
+    padding:3px;
+}
+
+
+
+
+
+
+
+
+/* ARROW */
+
+.lapmart-arrow-btn{
+    width:50px;
+    height:120px;
+    background:#f3f3f8;
+    border-radius:14px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    gap:4px;
+    color:#999;
+    margin-top:110px;
+}
+
+
+/* ===================================
+   TECHZONE CATEGORY SECTION
+=================================== */
+
+.techzone-category-section{
+    width:90%;
+    margin:90px auto;
+}
+
+
+
+
+
+
+/* WRAPPER */
+
+.techzone-category-wrapper{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:40px;
+}
+
+
+
+
+
+
+
+
+/* COLUMN */
+
+.techzone-category-column{
+    width:100%;
+}
+
+
+
+
+
+
+
+
+/* HEADER */
+
+.techzone-category-head{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+}
+
+.techzone-category-head h2{
+    font-size:22px;
+    font-weight:700;
+    color:#111;
+}
+
+.techzone-category-head a{
+    text-decoration:none;
+    color:#777;
+    font-size:16px;
+}
+
+
+
+
+
+
+
+
+/* BANNER */
+
+.techzone-banner-card{
+    height:240px;
+    border-radius:18px;
+    overflow:hidden;
+    position:relative;
+    margin-bottom:35px;
+}
+
+.techzone-banner-card img{
+    position:absolute;
+    right:0;
+    bottom:0;
+    max-width:70%;
+}
+
+
+
+
+
+
+
+
+/* AUDIO BANNER */
+
+.techzone-audio-banner{
+    background:#243c74;
+}
+
+.techzone-audio-banner h1{
+    position:absolute;
+    bottom:-20px;
+    left:20px;
+    font-size:90px;
+    color:rgba(0,0,0,0.12);
+    font-style:italic;
+}
+
+
+
+
+
+
+
+
+/* GAMING BANNER */
+
+.techzone-gaming-banner{
+    background:#e8e8f0;
+}
+
+.techzone-gaming-banner h1{
+    position:absolute;
+    bottom:-25px;
+    left:20px;
+    font-size:90px;
+    color:rgba(0,0,0,0.05);
+    font-style:italic;
+}
+
+
+
+
+
+
+
+
+/* OFFICE */
+
+.techzone-office-banner{
+    background:#2f3138;
+}
+
+.techzone-office-content{
+    text-align:center;
+    width:100%;
+    margin-top:10px;
+}
+
+.techzone-office-content p{
+    color:#cfcfcf;
+    margin-bottom:8px;
+}
+
+.techzone-office-content h3{
+    font-size:24px;
+}
+
+
+
+
+
+
+
+
+/* BANNER CONTENT */
+
+.techzone-banner-content{
+    position:absolute;
+    top:30px;
+    left:30px;
+    z-index:2;
+    width: 100%;
+}
+
+.techzone-banner-content h3{
+    color:white;
+    font-size:22px;
+    line-height:1.5;
+    font-weight:700;
+}
+
+.techzone-gaming-banner .techzone-banner-content h3{
+    color:#111;
+}
+
+
+
+
+
+
+
+
+/* ITEMS GRID */
+
+.techzone-items-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:35px 20px;
+}
+
+
+
+
+
+
+
+
+/* SMALL ITEM */
+
+.techzone-small-item{
+    text-align:center;
+}
+
+.techzone-item-circle{
+    width:130px;
+    height:130px;
+    border-radius:50%;
+    background:#ececf4;
+    margin:0 auto 18px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    transition:0.4s;
+}
+
+.techzone-item-circle:hover{
+    transform:translateY(-8px);
+}
+
+.techzone-item-circle img{
+    width:85px;
+    height:85px;
+    object-fit:contain;
+}
+
+
+
+
+
+
+
+
+/* TEXT */
+
+.techzone-small-item h4{
+    font-size:16px;
+    font-weight:700;
+    margin-bottom:8px;
+    color:#111;
+}
+
+.techzone-small-item p{
+    color:#777;
+    font-size:15px;
+}
+
+
+/* =========================================
+   RECENTLY VIEWED
+========================================= */
+
+.techx-recent-section{
+    width:90%;
+    margin:100px auto 0;
+}
+
+
+
+
+
+
+/* HEADER */
+
+.techx-recent-header{
+    display:flex;
+    align-items:center;
+    gap:30px;
+    margin-bottom:50px;
+}
+
+.techx-recent-header h2{
+    font-size:22px;
+    font-weight:700;
+    color:#111;
+}
+
+.techx-recent-header a{
+    text-decoration:none;
+    color:#777;
+    font-size:16px;
+}
+
+
+
+
+
+
+
+
+/* PRODUCTS */
+
+.techx-recent-products{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:40px;
+}
+
+
+
+
+
+
+
+
+/* CARD */
+
+.techx-recent-card{
+    position:relative;
+}
+
+.techx-recent-card img{
+    width:110px;
+    height:110px;
+    object-fit:contain;
+    display:block;
+    margin-bottom:15px;
+
+    transition:0.4s;
+}
+
+.techx-recent-card:hover img{
+    transform:scale(1.08);
+}
+
+
+
+
+
+
+
+
+/* TOP */
+
+.techx-recent-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+}
+
+.techx-recent-circle{
+    width:40px;
+    height:40px;
+    border-radius:50%;
+    background:#ececf4;
+}
+
+
+
+
+
+
+
+
+/* BADGES */
+
+.techx-recent-badge{
+    background:#111;
+    color:white;
+    font-size:12px;
+    padding:6px 12px;
+    border-radius:6px;
+    font-weight:600;
+}
+
+.techx-recent-save{
+    background:#ff9ea8;
+    color:white;
+    font-size:12px;
+    padding:8px 14px;
+    border-radius:8px;
+    line-height:1.5;
+    font-weight:600;
+}
+
+
+
+
+
+
+
+
+/* REVIEW */
+
+.techx-review-count{
+    color:#888;
+    font-size:14px;
+    margin-bottom:10px;
+}
+
+
+
+
+
+
+
+
+/* TITLE */
+
+.techx-recent-card h3{
+    font-size:16px;
+    line-height:1.6;
+    color:#111;
+    font-weight:700;
+    margin-bottom:18px;
+}
+
+
+
+
+
+
+
+
+/* PRICE */
+
+.techx-recent-card h4{
+    font-size:18px;
+    font-weight:700;
+    color:#111;
+}
+
+.techx-price-wrap{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.techx-new-price{
+    color:#ff4b3e;
+    font-size:18px;
+    font-weight:700;
+}
+
+.techx-old-price{
+    color:#888;
+    text-decoration:line-through;
+    font-size:16px;
+}
+
+
+
+
+
+
+
+
+/* =========================================
+   BRAND DIRECTORY
+========================================= */
+
+.techx-brand-directory{
+    width:100%;
+    background:#1f1f23;
+    margin-top:80px;
+    padding:70px 0;
+}
+
+.techx-brand-container{
+    width:90%;
+    margin:auto;
+}
+
+
+
+
+
+
+
+
+/* TITLE */
+
+.techx-brand-container h2{
+    color:#ff8ea1;
+    font-size:28px;
+    margin-bottom:40px;
+    font-weight:700;
+}
+
+
+
+
+
+
+
+
+/* ROW */
+
+.techx-brand-row{
+    display:flex;
+    flex-wrap:wrap;
+    gap:14px;
+    margin-bottom:25px;
+    align-items:center;
+}
+
+
+
+
+
+
+
+
+/* MAIN TITLE */
+
+.techx-brand-title{
+    color:#d9d9d9;
+    font-size:18px;
+    font-weight:700;
+}
+
+
+
+
+
+
+
+
+/* LINKS */
+
+.techx-brand-row a{
+    text-decoration:none;
+    color:#8f8f94;
+    font-size:17px;
+    position:relative;
+}
+
+.techx-brand-row a::after{
+    content:"|";
+    margin-left:14px;
+    color:#555;
+}
+
+.techx-brand-row a:last-child::after{
+    display:none;
+}
+
+.techx-brand-row a:hover{
+    color:white;
+}
+/* WOMEN DROPDOWN */
+
+.dropdown-menu-custom{
+    position: relative;
+}
+
+.custom-dropdown{
+    position: absolute;
+    top: 45px;
+    left: 0;
+
+    width: 220px;
+
+    background: #fff;
+
+    padding: 15px 0;
+
+    border-radius: 12px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+
+    list-style: none;
+
+    opacity: 0;
+    visibility: hidden;
+
+    transform: translateY(10px);
+
+    transition: 0.3s ease;
+
+    z-index: 999;
+}
+
+.dropdown-menu-custom:hover .custom-dropdown{
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.custom-dropdown li{
+    padding: 10px 20px;
+}
+
+.custom-dropdown li a{
+    text-decoration: none;
+
+    color: #555;
+
+    font-size: 17px;
+
+    transition: 0.3s;
+}
+
+.custom-dropdown li a:hover{
+    color: #ff6b81;
+    padding-left: 5px;
+}
+
+/* =========================
+   TECHX RESPONSIVE
+========================= */
+
+@media(max-width:991px){
+
+    /* RECENT PRODUCTS */
+
+    .techx-recent-products{
+        grid-template-columns:repeat(2,1fr);
+        gap:30px;
+    }
+
+    .techx-recent-card img{
+        width:90px;
+        height:90px;
+    }
+
+    .techx-recent-card h3{
+        font-size:15px;
+    }
+
+
+
+
+
+
+    /* BRAND DIRECTORY */
+
+    .techx-brand-directory{
+        padding:50px 20px;
+    }
+
+    .techx-brand-container{
+        width:100%;
+    }
+
+    .techx-brand-container h2{
+        font-size:24px;
+    }
+
+    .techx-brand-row{
+        gap:10px;
+        margin-bottom:20px;
+    }
+
+    .techx-brand-title{
+        font-size:16px;
+    }
+
+    .techx-brand-row a{
+        font-size:15px;
+    }
+
+
+
+
+
+
+    /* WOMEN DROPDOWN */
+
+    .custom-dropdown{
+        position:static;
+
+        width:100%;
+
+        opacity:1;
+        visibility:visible;
+
+        transform:none;
+
+        display:none;
+
+        margin-top:10px;
+
+        box-shadow:none;
+
+        border:1px solid #eee;
+    }
+
+    .dropdown-menu-custom:hover .custom-dropdown{
+        display:block;
+    }
+
+}
+
+
+
+
+
+/* MOBILE */
+
+@media(max-width:576px){
+
+    /* RECENT SECTION */
+
+    .techx-recent-section{
+        width:95%;
+        margin:60px auto 0;
+    }
+
+
+
+
+
+
+    /* HEADER */
+
+    .techx-recent-header{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:10px;
+        margin-bottom:30px;
+    }
+
+    .techx-recent-header h2{
+        font-size:20px;
+    }
+
+    .techx-recent-header a{
+        font-size:14px;
+    }
+
+
+
+
+
+
+    /* PRODUCTS */
+
+    .techx-recent-products{
+        grid-template-columns:1fr;
+        gap:25px;
+    }
+
+    .techx-recent-card{
+        padding:15px;
+        border:1px solid #eee;
+        border-radius:12px;
+    }
+
+    .techx-recent-card img{
+        width:80px;
+        height:80px;
+    }
+
+    .techx-recent-top{
+        margin-bottom:15px;
+    }
+
+    .techx-recent-circle{
+        width:35px;
+        height:35px;
+    }
+
+
+
+
+
+
+    /* BADGES */
+
+    .techx-recent-badge,
+    .techx-recent-save{
+        font-size:11px;
+        padding:6px 10px;
+    }
+
+
+
+
+
+
+    /* TEXT */
+
+    .techx-review-count{
+        font-size:13px;
+    }
+
+    .techx-recent-card h3{
+        font-size:14px;
+        line-height:1.5;
+    }
+
+    .techx-recent-card h4,
+    .techx-new-price{
+        font-size:16px;
+    }
+
+    .techx-old-price{
+        font-size:14px;
+    }
+
+
+
+
+
+
+    /* BRAND DIRECTORY */
+
+    .techx-brand-directory{
+        margin-top:50px;
+        padding:40px 15px;
+    }
+
+    .techx-brand-container h2{
+        font-size:20px;
+        margin-bottom:25px;
+    }
+
+    .techx-brand-row{
+        gap:8px;
+    }
+
+    .techx-brand-title{
+        width:100%;
+        font-size:15px;
+        margin-bottom:5px;
+    }
+
+    .techx-brand-row a{
+        font-size:13px;
+    }
+
+
+
+
+
+
+    /* DROPDOWN */
+
+    .custom-dropdown li{
+        padding:8px 15px;
+    }
+
+    .custom-dropdown li a{
+        font-size:14px;
+    }
+
+}
+</style>
+{% extends 'base.html' %}
+
+{% block content %}
+
+{% load static %}
+
+<section class="laptop-page">
+
+    <div class="laptop-container">
+
+
+        <!-- LEFT SIDEBAR -->
+
+        <div class="left-sidebar">
+
+            <h3>SALE 40% OFF</h3>
+
+            <ul>
+
+                <li>Laptops</li>
+                <li>PC & Computers</li>
+                <li>Cell Phones</li>
+                <li>Tablets</li>
+                <li>Gaming & VR</li>
+                <li>Networking</li>
+                <li>Cameras</li>
+                <li>Sounds</li>
+                <li>Office</li>
+                <li>Storage, USB</li>
+                <li>Accessories</li>
+                <li>Clearance</li>
+
+            </ul>
+
+        </div>
+
+
+
+        <!-- CENTER CONTENT -->
+
+        <div class="center-content">
+
+
+            <!-- BIG BANNER -->
+
+            <div class="main-banner">
+
+                <img src="{% static 'images/bannerheadphone.jpg' %}" alt="">
+
+                <div class="banner-content">
+
+                    <h1>
+                        Noise Cancelling
+                        <span>Headphone</span>
+                    </h1>
+
+                    <p>
+                        Boso Over-Ear Headphone <br>
+                        Wifi, Voice Assistant, <br>
+                        Low Latency Game Mde
+                    </p>
+
+                    <a href="#">BUY NOW</a>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- SMALL BANNERS -->
+
+            <div class="small-banners">
+
+
+                <!-- LEFT -->
+
+                <div class="small-banner">
+
+                    <img src="{% static 'images/playstation3.jpg' %}" alt="">
+
+                    <div class="small-content">
+
+                        <h3>Sono Playgo 5</h3>
+
+                        <p>from <span>$569</span></p>
+
+                        <a href="#">DISCOVER NOW</a>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- RIGHT -->
+
+                <div class="small-banner keyboard-banner">
+
+                    <img src="{% static 'images/laptop.jpg' %}" alt="">
+
+                    <div class="small-content">
+
+                        <h3>
+                            Logitech Bluetooth
+                            <span>Keyboard</span>
+                        </h3>
+
+                        <p>Best for all device</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- RIGHT SIDEBAR -->
+
+        <div class="right-sidebar">
+
+
+            <!-- WATCH -->
+
+            <div class="watch-card">
+
+                <img src="{% static 'images/apple.jpg' %}" alt="">
+
+                <div class="watch-content">
+
+                    <small>XOMIA</small>
+
+                    <h2>
+                        Sport Water
+                        Resistance
+                        Watch
+                    </h2>
+
+                    <a href="#">SHOP NOW</a>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- CAMERA -->
+
+            <div class="camera-card">
+
+                <img src="{% static 'images/camera.jpg' %}" alt="">
+
+                <div class="camera-content">
+
+                    <h2>
+                        OKODO <br>
+                        HERO 11+ <br>
+                        BLACK
+                    </h2>
+
+                    <p>FROM</p>
+
+                    <span>$169</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+<!-- FEATURED BRANDS -->
+ <section class="section1">
+
+<section class="brands-section">
+
+    <div class="brands-header">
+
+        <h2>FEATURED BRANDS</h2>
+
+        <a href="#">View All</a>
+
+    </div>
+
+
+    <div class="brands-container">
+
+        <img src="{% static 'images/logo.png' %}" alt="">
+        <!-- <img src="{% static 'images/brand2.png' %}" alt="">
+        <img src="{% static 'images/brand3.png' %}" alt="">
+        <img src="{% static 'images/brand4.png' %}" alt="">
+        <img src="{% static 'images/brand5.png' %}" alt="">
+        <img src="{% static 'images/brand6.png' %}" alt="">
+        <img src="{% static 'images/brand7.png' %}" alt="">
+        <img src="{% static 'images/brand8.png' %}" alt="">
+        <img src="{% static 'images/brand9.png' %}" alt="">
+        <img src="{% static 'images/brand10.png' %}" alt=""> -->
+
+    </div>
+
+</section>
+
+
+
+
+<!-- TOP CATEGORIES -->
+
+<section class="top-categories">
+
+    <div class="category-header">
+
+        <h2>TOP CATEGORIES</h2>
+
+        <a href="#">View All</a>
+
+    </div>
+
+
+    <div class="category-container">
+
+        <div class="category-card">
+
+            <img src="{% static 'images/laptop.jpg' %}" alt="">
+            <h3>Laptops</h3>
+
+        </div>
+
+        <div class="category-card">
+
+            <img src="{% static 'images/playstation.jpg' %}" alt="">
+            <h3>PC Gaming</h3>
+
+        </div>
+
+        <div class="category-card">
+
+            <img src="{% static 'images/headphone1.jpg' %}" alt="">
+            <h3>Headphones</h3>
+
+        </div>
+
+        <div class="category-card">
+
+            <img src="{% static 'images/playstation3.jpg' %}" alt="">
+            <h3>Monitors</h3>
+
+        </div>
+
+    </div>
+
+</section>
+ </section>
+
+ {% load static %}
+
+<section class="dealx-section">
+
+    <!-- TOP TITLE -->
+
+    <div class="dealx-header">
+
+        <h2>DEALS OF THE DAY</h2>
+
+        <span>e <br> w <br> A</span>
+
+    </div>
+
+
+
+    <div class="dealx-container">
+
+
+        <!-- LEFT THUMBNAILS -->
+
+        <div class="dealx-thumbnails">
+
+            <img src="{% static 'images/phoneside1.jpg' %}" alt="">
+            <img src="{% static 'images/phoneside2.jpg' %}" alt="">
+            <img src="{% static 'images/phoneside3.jpg' %}" alt="">
+            <img src="{% static 'images/phoneside1.jpg' %}" alt="">
+
+        </div>
+
+
+
+        <!-- MAIN PRODUCT IMAGE -->
+
+        <div class="dealx-main-image">
+
+            <div class="dealx-save-badge">
+
+                SAVE <br>
+                <span>$199.00</span>
+
+            </div>
+
+            <img src="{% static 'images/phonesides.jpg' %}" alt="">
+
+        </div>
+
+
+
+        <!-- PRODUCT DETAILS -->
+
+        <div class="dealx-details">
+
+            <small>(12)</small>
+
+            <h2>
+                Xioma Redmi Note 11 Pro
+                256GB 2023, Black Smartphone
+            </h2>
+
+            <div class="dealx-price">
+
+                <span class="dealx-new-price">$569.00</span>
+
+                <del>$759.00</del>
+
+            </div>
+
+
+
+            <ul>
+
+                <li>Intel LGA 1700 Socket: Supports 13th & 12th Gen Intel Core</li>
+
+                <li>DDR5 Compatible: 4*SMD DIMMs with XMP 3.0 Memory</li>
+
+                <li>Commanding Power Design: Twin 16+1+2 Phases Digital VRM</li>
+
+            </ul>
+
+
+
+            <div class="dealx-tags">
+
+                <span>FREE SHIPPING</span>
+
+                <span>FREE GIFT</span>
+
+            </div>
+
+
+
+            <!-- TIMER -->
+
+            <div class="dealx-timer-area">
+
+                <div class="dealx-timer-text">
+
+                    <h4>
+                        HURRY UP! <br>
+                        PROMOTION WILL <br>
+                        EXPIRES IN
+                    </h4>
+
+                </div>
+
+
+
+                <div class="dealx-timer-box">
+
+                    <h3 id="dealx-days">00</h3>
+                    <p>d</p>
+
+                </div>
+
+                <div class="dealx-timer-box">
+
+                    <h3 id="dealx-hours">00</h3>
+                    <p>h</p>
+
+                </div>
+
+                <div class="dealx-timer-box">
+
+                    <h3 id="dealx-minutes">00</h3>
+                    <p>m</p>
+
+                </div>
+
+                <div class="dealx-timer-box">
+
+                    <h3 id="dealx-seconds">00</h3>
+                    <p>s</p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- SOLD BAR -->
+
+            <div class="dealx-progress">
+
+                <div class="dealx-progress-fill"></div>
+
+            </div>
+
+            <p class="dealx-sold">
+                Sold:
+                <strong>26/75</strong>
+            </p>
+
+        </div>
+
+
+
+        <!-- RIGHT ADS -->
+
+        <div class="dealx-right-ads">
+
+            <div class="dealx-ad-card">
+
+                <img src="{% static 'images/playstation.jpg' %}" alt="">
+
+            </div>
+
+            <div class="dealx-ad-card">
+
+                <img src="{% static 'images/laptop.jpg' %}" alt="">
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- GREEN BANNER -->
+
+    <div class="dealx-green-banner">
+
+        🌟 Member get
+        <span>FREE SHIPPING*</span>
+        with no order minimum!.
+        *Restriction apply
+        <a href="#">Try free 30-days trial!</a>
+
+    </div>
+
+</section>
+
+{% load static %}
+
+<section class="techx-best-seller-section">
+
+
+    <!-- TOP MENU -->
+
+    <div class="techx-best-header">
+
+        <div class="techx-best-tabs">
+
+            <h2 class="active">BEST SELLER</h2>
+            <h2>NEW IN</h2>
+            <h2>POPULAR</h2>
+
+        </div>
+
+        <a href="#">View All</a>
+
+    </div>
+
+
+
+    <!-- PRODUCTS -->
+
+    <div class="techx-best-products">
+
+
+
+        <!-- PRODUCT 1 -->
+
+        <div class="techx-best-card">
+
+            <div class="techx-circle"></div>
+
+            <div class="techx-sale-badge">
+
+                SAVE <br>
+                <span>$199.00</span>
+
+            </div>
+
+            <!-- <img src="{% static 'images/headphone1.jpg' %}" alt=""> -->
+             <!-- MAIN PRODUCT IMAGE -->
+
+<div class="techx-product-image">
+
+    <img 
+    id="techx-main-headphone"
+    src="{% static 'images/headphone1.jpg' %}" 
+    alt="">
+
+</div>
+
+
+            <small>(152)</small>
+
+            <h3>
+                BOSO 2 Wireless On Ear
+                Headphone
+            </h3>
+
+            <div class="techx-price">
+
+                <span>$359.00</span>
+
+            </div>
+
+
+            <div class="techx-tags">
+
+                <span>FREE SHIPPING</span>
+                <span>FREE GIFT</span>
+
+            </div>
+
+
+            <p class="techx-stock">In stock</p>
+
+
+           <!-- MAIN IMAGE -->
+
+<!-- <img 
+id="techx-main-headphone"
+src="{% static 'images/headphone-white.png' %}" 
+alt=""> -->
+
+
+
+<!-- COLORS -->
+
+<div class="techx-colors">
+
+    <!-- WHITE -->
+
+    <img 
+    src="{% static 'images/headphone1.jpg' %}" 
+    alt=""
+    onclick="changeTechxHeadphone(this.src)">
+
+
+
+    <!-- BLACK -->
+
+    <img 
+    src="{% static 'images/headphone2.jpg' %}" 
+    alt=""
+    onclick="changeTechxHeadphone(this.src)">
+
+</div>
+
+        </div>
+
+
+
+
+
+        <!-- PRODUCT 2 -->
+
+        <div class="techx-best-card">
+
+            <div class="techx-circle"></div>
+
+            <div class="techx-sale-badge">
+
+                SAVE <br>
+                <span>$59.00</span>
+
+            </div>
+
+            <img src="{% static 'images/ipad.jpg' %}" alt="">
+
+
+            <small>(152)</small>
+
+            <h3>
+                OPod Pro 12.9 Inch M1 2023,
+                64GB + WiFi, GPS
+            </h3>
+
+            <div class="techx-price">
+
+                <span>$569.00</span>
+                <del>$759.00</del>
+
+            </div>
+
+
+            <div class="techx-tags">
+
+                <span>FREE SHIPPING</span>
+
+            </div>
+
+
+            <p class="techx-stock">In stock</p>
+
+        </div>
+
+
+
+
+
+
+        <!-- PRODUCT 3 -->
+
+        <div class="techx-best-card">
+
+            <div class="techx-circle"></div>
+
+            <img src="{% static 'images/playstation.jpg' %}" alt="">
+
+
+            <small>(8)</small>
+
+            <h3>
+                uLosk Mini case 2.0,
+                Xenon i10 / 32GB /
+                SSD 512GB / VGA 8GB
+            </h3>
+
+            <div class="techx-price">
+
+                <span>$1,729.00</span>
+                <del>$2,119.00</del>
+
+            </div>
+
+
+            <div class="techx-tags">
+
+                <span>FREE SHIPPING</span>
+
+            </div>
+
+
+            <p class="techx-outstock">Out of stock</p>
+
+        </div>
+
+
+
+
+
+
+        <!-- PRODUCT 4 -->
+
+        <div class="techx-best-card">
+
+            <div class="techx-circle"></div>
+
+            <img src="{% static 'images/watch.png' %}" alt="">
+
+
+            <small>(12)</small>
+
+            <h3>
+                Opplo Watch Series 8 GPS +
+                Cellular Stainless Steel Case
+                with Milanese Loop
+            </h3>
+
+            <div class="techx-price">
+
+                <span>$979.00 - $1,259.00</span>
+
+            </div>
+
+
+            <div class="techx-tags">
+
+                <span>$2.98 SHIPPING</span>
+
+            </div>
+
+
+            <p class="techx-stock">PRE - ORDER</p>
+
+        </div>
+
+
+
+
+
+
+
+        <!-- PRODUCT 5 -->
+
+        <div class="techx-best-card">
+
+            <div class="techx-circle"></div>
+
+            <div class="techx-sale-badge">
+
+                SAVE <br>
+                <span>$3.00</span>
+
+            </div>
+
+            <img src="{% static 'images/charge.jpg' %}" alt="">
+
+
+            <small>(9)</small>
+
+            <h3>
+                iSmart 24V Charger
+            </h3>
+
+            <div class="techx-price">
+
+                <span>$9.00</span>
+                <del>$12.00</del>
+
+            </div>
+
+
+            <div class="techx-tags">
+
+                <span>$3.98 SHIPPING</span>
+
+            </div>
+
+
+            <p class="techx-stock">Contact</p>
+
+        </div>
+
+
+
+    </div>
+
+</section>
+
+{% load static %}
+
+<section class="brandx-new-section">
+
+
+    <!-- TITLE -->
+
+    <div class="brandx-header">
+
+        <h2>BRAND NEW FOR YOU</h2>
+
+        <div class="brandx-slider-buttons">
+
+            <button>‹</button>
+            <button>›</button>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- CARDS -->
+
+    <div class="brandx-card-container">
+
+
+
+        <!-- CARD 1 -->
+
+        <div class="brandx-card">
+
+            <div class="brandx-image">
+
+                <img src="{% static 'images/speaker.jpg' %}" alt="">
+
+            </div>
+
+            <div class="brandx-content">
+
+                <h3>Zumac Steel Computer Case</h3>
+
+                <p>
+                    And an option to upgrade every three years
+                </p>
+
+                <a href="#">SHOP NOW</a>
+
+            </div>
+
+        </div>
+
+
+
+
+
+        <!-- CARD 2 -->
+
+        <div class="brandx-card">
+
+            <div class="brandx-image">
+
+                <img src="{% static 'images/gaming.jpg' %}" alt="">
+
+            </div>
+
+            <div class="brandx-content">
+
+                <h3>
+                    Summer Sale with Sale up to 50% OFF
+                    for Foam Gaming Chair.
+                </h3>
+
+                <p>
+                    Limited time offer. Hurry up
+                </p>
+
+                <a href="#">SHOP NOW</a>
+
+            </div>
+
+        </div>
+
+
+
+
+
+
+        <!-- CARD 3 -->
+
+        <div class="brandx-card">
+
+            <div class="brandx-image">
+
+                <img src="{% static 'images/chair.jpg' %}" alt="">
+
+            </div>
+
+            <div class="brandx-content">
+
+                <h3>
+                    Summer Sale with Sale up to 50% OFF
+                    for Foam Gaming Chair.
+                </h3>
+
+                <p>
+                    Limited time offer. Hurry up
+                </p>
+
+                <a href="#">SHOP NOW</a>
+
+            </div>
+
+        </div>
+
+
+
+
+
+
+
+        <!-- CARD 4 -->
+
+        <div class="brandx-card">
+
+            <div class="brandx-image">
+
+                <img src="{% static 'images/iped.jpg' %}" alt="">
+
+            </div>
+
+            <div class="brandx-content">
+
+                <h3>
+                    iPed Pro Mini 6 - Powerful I in hand
+                </h3>
+
+                <p>
+                    From $19.99/month for 36 months.
+                    $280.35 final payment due in month 37
+                </p>
+
+                <a href="#">SHOP NOW</a>
+
+            </div>
+
+        </div>
+
+
+
+    </div>
+
+</section>
+
+{% load static %}
+
+<section class="lapzone-section">
+
+    <!-- TITLE -->
+
+    <div class="lapzone-header">
+
+        <h2>TOP CELLPHONES AND TABLETS</h2>
+
+        <a href="#">View All</a>
+
+    </div>
+
+
+
+    <div class="lapzone-main-grid">
+
+
+        <!-- LEFT BANNER -->
+
+        <!-- <div class="lapzone-banner"> -->
+
+            <!-- <div class="lapzone-banner-content">
+
+                <h1>
+                    Mobok 2 <br>
+                    Superchard
+                </h1>
+
+                <h3>By M2</h3>
+
+                <p>
+                    Start from <span>$1199</span>
+                </p>
+
+            </div> -->
+
+            <img
+            src="{% static 'images/redmi.jpg' %}"
+            alt="">
+
+        <!-- </div> -->
+
+
+
+
+
+        <!-- RIGHT CATEGORY -->
+
+        <div class="lapzone-category-grid">
+
+
+
+            <!-- ITEM -->
+
+            <div class="lapzone-category-item">
+
+                <div>
+
+                    <h4>IPhone(iOS)</h4>
+                    <p>74 Items</p>
+
+                </div>
+
+                <img
+                src="{% static 'images/phoneside1.jpg' %}"
+                alt="">
+
+            </div>
+
+
+
+
+
+            <!-- ITEM -->
+
+            <div class="lapzone-category-item">
+
+                <div>
+
+                    <h4>Android</h4>
+                    <p>5 Items</p>
+
+                </div>
+
+                <img
+                src="{% static 'images/iped.jpg' %}"
+                alt="">
+
+            </div>
+
+
+
+
+
+
+            <!-- ITEM -->
+
+            <div class="lapzone-category-item">
+
+                <div>
+
+                    <h4>5G Support</h4>
+                    <p>22 Items</p>
+
+                </div>
+
+                <img
+                src="{% static 'images/phoneside1.jpg' %}"
+                alt="">
+
+            </div>
+
+
+
+
+
+
+            <!-- ITEM -->
+
+            <div class="lapzone-category-item">
+
+                <div>
+
+                    <h4>Gaming</h4>
+                    <p>55 Items</p>
+
+                </div>
+
+                <img
+                src="{% static 'images/laptop.jpg' %}"
+                alt="">
+
+            </div>
+
+
+
+
+
+
+
+            <!-- ITEM -->
+
+            <div class="lapzone-category-item">
+
+                <div>
+
+                    <h4>Xiomai</h4>
+                    <p>32 Items</p>
+
+                </div>
+
+                <img
+                src="{% static 'images/ipad.jpg' %}"
+                alt="">
+
+            </div>
+
+
+
+
+
+
+
+            <!-- ITEM -->
+
+            <div class="lapzone-category-item">
+
+                <div>
+
+                    <h4>Accessories</h4>
+                    <p>16 Items</p>
+
+                </div>
+
+                <img
+                src="{% static 'images/phonesides.jpg' %}"
+                alt="">
+
+            </div>
+
+
+
+
+        </div>
+
+    </div>
+
+</section>
+
+  <!-- LINE -->
+
+    <div class="mobzone-line"></div>
+
+
+
+
+
+
+    <!-- PRODUCTS -->
+
+    <div class="mobzone-products">
+
+
+
+        <!-- PREV -->
+
+        <div class="mobzone-arrow">
+
+            <span>p</span>
+            <span>r</span>
+            <span>e</span>
+            <span>v</span>
+
+        </div>
+
+
+
+
+
+
+        <!-- CARD -->
+
+        <div class="mobzone-card">
+
+            <div class="mobzone-circle"></div>
+
+            <div class="mobzone-badge">
+                SAVE <br>
+                $199.00
+            </div>
+
+            <img
+            src="{% static 'images/mobile5.jpg' %}"
+            alt=""
+            class="mobzone-product-img">
+
+
+            <p class="mobzone-review">(152)</p>
+
+            <h3>
+                SROK Smart Phone 128GB,
+                Oled Retina
+            </h3>
+
+            <div class="mobzone-price">
+
+                <span class="mobzone-new-price">
+                    $579.00
+                </span>
+
+                <span class="mobzone-old-price">
+                    $859.00
+                </span>
+
+            </div>
+
+            <div class="mobzone-tag">
+                FREE SHIPPING
+            </div>
+
+            <p class="mobzone-stock">
+                In stock
+            </p>
+
+        </div>
+
+
+
+
+
+
+
+
+        <!-- CARD -->
+
+        <div class="mobzone-card">
+
+            <div class="mobzone-circle"></div>
+
+            <div class="mobzone-new-badge">
+                NEW
+            </div>
+
+            <img
+            src="{% static 'images/mobile4.jpg' %}"
+            alt=""
+            class="mobzone-product-img">
+
+
+            <p class="mobzone-review">(152)</p>
+
+            <h3>
+                aPod Pro Tablet 2023 LTE +
+                Wifi, GPS Cellular 12.9 Inch,
+                512GB
+            </h3>
+
+            <div class="mobzone-price">
+
+                <span class="mobzone-main-price">
+                    $979.00 - $1,259.00
+                </span>
+
+            </div>
+
+            <div class="mobzone-dark-tag">
+                $2.98 SHIPPING
+            </div>
+
+            <p class="mobzone-stock">
+                In stock
+            </p>
+
+        </div>
+
+
+
+
+
+
+
+
+
+        <!-- CARD -->
+
+        <div class="mobzone-card">
+
+            <div class="mobzone-circle"></div>
+
+            <img
+            src="{% static 'images/ipad.jpg' %}"
+            alt=""
+            class="mobzone-product-img">
+
+
+            <p class="mobzone-review">(5)</p>
+
+            <h3>
+                OPod Pro 12.9 Inch M1 2023,
+                64GB + WiFi, GPS
+            </h3>
+
+            <div class="mobzone-price">
+
+                <span class="mobzone-main-price">
+                    $659.00
+                </span>
+
+            </div>
+
+            <div class="mobzone-tag-flex">
+
+                <div class="mobzone-tag">
+                    FREE SHIPPING
+                </div>
+
+                <div class="mobzone-tag">
+                    FREE GIFT
+                </div>
+
+            </div>
+
+            <p class="mobzone-stock">
+                In stock
+            </p>
+
+
+            <!-- SMALL IMAGES -->
+
+            <div class="mobzone-mini-images">
+
+                <img
+                src="{% static 'images/mobile2.jpg' %}"
+                alt="">
+
+                <img
+                src="{% static 'images/mobile1.jpg' %}"
+                alt="">
+
+                <img
+                src="{% static 'images/mobile3.jpg' %}"
+                alt="">
+
+            </div>
+
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- CARD -->
+
+        <div class="mobzone-card">
+
+            <div class="mobzone-circle"></div>
+
+            <div class="mobzone-badge">
+                SAVE <br>
+                $59.00
+            </div>
+
+            <img
+            src="{% static 'images/mobile2.jpg' %}"
+            alt=""
+            class="mobzone-product-img">
+
+
+            <p class="mobzone-review">(9)</p>
+
+            <h3>
+                Xiamoi Redmi Note 5,
+                64GB
+            </h3>
+
+            <div class="mobzone-price">
+
+                <span class="mobzone-new-price">
+                    $1,239.00
+                </span>
+
+                <span class="mobzone-old-price">
+                    $1,619.00
+                </span>
+
+            </div>
+
+            <div class="mobzone-tag">
+                FREE SHIPPING
+            </div>
+
+            <p class="mobzone-stock">
+                Contact
+            </p>
+
+        </div>
+
+
+
+
+
+
+
+
+
+
+        <!-- CARD -->
+
+        <div class="mobzone-card">
+
+            <div class="mobzone-circle"></div>
+
+            <img
+            src="{% static 'images/mobile1.jpg' %}"
+            alt=""
+            class="mobzone-product-img">
+
+
+            <p class="mobzone-review">(8)</p>
+
+            <h3>
+                Microsute Alpha Ultra S5
+                Surface 128GB 2022, Sliver
+            </h3>
+
+            <div class="mobzone-price">
+
+                <span class="mobzone-main-price">
+                    $1,729.00
+                </span>
+
+            </div>
+
+            <div class="mobzone-tag">
+                FREE SHIPPING
+            </div>
+
+            <p class="mobzone-stock">
+                Contact
+            </p>
+
+
+
+            <div class="mobzone-mini-images">
+
+                <img
+                src="{% static 'images/mobile1.jpg' %}"
+                alt="">
+
+                <img
+                src="{% static 'images/mobile2.jpg' %}"
+                alt="">
+
+            </div>
+
+        </div>
+
+
+
+
+
+
+
+        <!-- NEXT -->
+
+        <div class="mobzone-arrow">
+
+            <span>n</span>
+            <span>e</span>
+            <span>x</span>
+            <span>t</span>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<div class="lapzone-main-grid">
+
+
+        <!-- LEFT BANNER -->
+
+        <!-- <div class="lapzone-banner"> -->
+
+            <!-- <div class="lapzone-banner-content">
+
+                <h1>
+                    Mobok 2 <br>
+                    Superchard
+                </h1>
+
+                <h3>By M2</h3>
+
+                <p>
+                    Start from <span>$1199</span>
+                </p>
+
+            </div> -->
+
+            <img
+            src="{% static 'images/redmibanner.jpg' %}"
+            alt="">
+
+        <!-- </div> -->
+
+
+
+
+
+        <!-- RIGHT CATEGORY -->
+
+        <div class="lapzone-category-grid">
+
+
+
+            <!-- ITEM -->
+
+            <div class="lapzone-category-item">
+
+                <div>
+
+                    <h4>Macbook</h4>
+                    <p>74 Items</p>
+
+                </div>
+
+                <img
+                src="{% static 'images/ipad.jpg' %}"
+                alt="">
+
+            </div>
+
+
+
+
+
+            <!-- ITEM -->
+
+            <div class="lapzone-category-item">
+
+                <div>
+
+                    <h4>Gaming PC</h4>
+                    <p>5 Items</p>
+
+                </div>
+
+                <img
+                src="{% static 'images/playstation.jpg' %}"
+                alt="">
+
+            </div>
+
+
+
+
+
+
+            <!-- ITEM -->
+
+            <div class="lapzone-category-item">
+
+                <div>
+
+                    <h4>Laptop Office</h4>
+                    <p>22 Items</p>
+
+                </div>
+
+                <img
+                src="{% static 'images/laptop.jpg' %}"
+                alt="">
+
+            </div>
+
+
+
+
+
+
+            <!-- ITEM -->
+
+            <div class="lapzone-category-item">
+
+                <div>
+
+                    <h4>Laptop 15"</h4>
+                    <p>55 Items</p>
+
+                </div>
+
+                <img
+                src="{% static 'images/laptop1.jpg' %}"
+                alt="">
+
+            </div>
+
+
+
+
+
+
+
+            <!-- ITEM -->
+
+            <div class="lapzone-category-item">
+
+                <div>
+
+                    <h4>MI 2023</h4>
+                    <p>32 Items</p>
+
+                </div>
+
+                <img
+                src="{% static 'images/laptop3.jpg' %}"
+                alt="">
+
+            </div>
+
+
+
+
+
+
+
+            <!-- ITEM -->
+
+            <div class="lapzone-category-item">
+
+                <div>
+
+                    <h4>Second hand</h4>
+                    <p>16 Items</p>
+
+                </div>
+
+                <img
+                src="{% static 'images/iped.jpg' %}"
+                alt="">
+
+            </div>
+
+
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+{% load static %}
+
+<section class="lapmart-products-section">
+
+
+    <!-- PRODUCTS -->
+
+    <div class="lapmart-products-wrapper">
+
+
+        <!-- PREV BUTTON -->
+
+        <div class="lapmart-arrow-btn">
+
+            <span>p</span>
+            <span>r</span>
+            <span>e</span>
+            <span>v</span>
+
+        </div>
+
+
+
+
+
+
+        <!-- PRODUCT 1 -->
+
+        <div class="lapmart-product-card">
+
+            <div class="lapmart-top-circle"></div>
+
+            <div class="lapmart-new-badge">
+                NEW
+            </div>
+
+            <img
+            src="{% static 'images/ipad.jpg' %}"
+            alt=""
+            class="lapmart-product-image">
+
+
+            <p class="lapmart-review">
+                (152)
+            </p>
+
+            <h3>
+                Pineapple Macbook Pro
+                2022 M1 / 512 GB
+            </h3>
+
+            <div class="lapmart-price">
+                $579.00
+            </div>
+
+            <div class="lapmart-tag">
+                FREE SHIPPING
+            </div>
+
+            <p class="lapmart-stock">
+                In stock
+            </p>
+
+        </div>
+
+
+
+
+
+
+
+
+        <!-- PRODUCT 2 -->
+
+        <div class="lapmart-product-card">
+
+            <div class="lapmart-top-circle"></div>
+
+            <div class="lapmart-new-badge">
+                NEW
+            </div>
+
+            <img
+            src="{% static 'images/speaker.jpg' %}"
+            alt=""
+            class="lapmart-product-image">
+
+
+            <p class="lapmart-review">
+                (8)
+            </p>
+
+            <h3>
+                C&O Bluetooth Speaker
+            </h3>
+
+            <div class="lapmart-price">
+                $979.00
+            </div>
+
+            <div class="lapmart-tag">
+                FREE SHIPPING
+            </div>
+
+            <p class="lapmart-stock">
+                In stock
+            </p>
+
+
+            <!-- COLORS -->
+
+            <div class="lapmart-mini-colors">
+
+                <img
+                src="{% static 'images/speaker.jpg' %}"
+                alt="">
+
+                <img
+                src="{% static 'images/gaming.jpg' %}"
+                alt="">
+
+            </div>
+
+        </div>
+
+
+
+
+
+
+
+
+
+        <!-- PRODUCT 3 -->
+
+        <div class="lapmart-product-card">
+
+            <div class="lapmart-top-circle"></div>
+
+            <img
+            src="{% static 'images/imac.jpg' %}"
+            alt=""
+            class="lapmart-product-image">
+
+
+            <p class="lapmart-review">
+                (5)
+            </p>
+
+            <h3>
+                Gigaby Custome Case,
+                i7/16GB / SSD 256GB
+            </h3>
+
+            <div class="lapmart-price">
+                $1,259.00
+            </div>
+
+            <div class="lapmart-tag-flex">
+
+                <div class="lapmart-tag">
+                    FREE SHIPPING
+                </div>
+
+                <div class="lapmart-tag">
+                    FREE GIFT
+                </div>
+
+            </div>
+
+            <p class="lapmart-stock">
+                In stock
+            </p>
+
+        </div>
+
+
+
+
+
+
+
+
+
+        <!-- PRODUCT 4 -->
+
+        <div class="lapmart-product-card">
+
+            <div class="lapmart-top-circle"></div>
+
+            <div class="lapmart-save-badge">
+
+                SAVE <br>
+                $59.00
+
+            </div>
+
+            <img
+            src="{% static 'images/gaming1.jpg' %}"
+            alt=""
+            class="lapmart-product-image">
+
+
+            <p class="lapmart-review">
+                (9)
+            </p>
+
+            <h3>
+                BEOS PC Gaming Case
+            </h3>
+
+            <div class="lapmart-price-row">
+
+                <span class="lapmart-new-price">
+                    $1,239.00
+                </span>
+
+                <span class="lapmart-old-price">
+                    $1,619.00
+                </span>
+
+            </div>
+
+            <div class="lapmart-dark-tag">
+                $2.98 SHIPPING
+            </div>
+
+            <p class="lapmart-stock">
+                Contact
+            </p>
+
+        </div>
+
+
+
+
+
+
+
+
+
+
+        <!-- PRODUCT 5 -->
+
+        <div class="lapmart-product-card">
+
+            <div class="lapmart-top-circle"></div>
+
+            <img
+            src="{% static 'images/imac1.jpg' %}"
+            alt=""
+            class="lapmart-product-image">
+
+
+            <p class="lapmart-review">
+                (8)
+            </p>
+
+            <h3>
+                aMoc All-in-one Computer
+                M1
+            </h3>
+
+            <div class="lapmart-price">
+                $1,729.00
+            </div>
+
+            <div class="lapmart-tag">
+                FREE SHIPPING
+            </div>
+
+            <p class="lapmart-stock">
+                Contact
+            </p>
+
+        </div>
+
+
+
+
+
+
+
+        <!-- NEXT BUTTON -->
+
+        <div class="lapmart-arrow-btn">
+
+            <span>n</span>
+            <span>e</span>
+            <span>x</span>
+            <span>t</span>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+   
+{% load static %}
+
+<section class="techzone-category-section">
+
+    <div class="techzone-category-wrapper">
+
+
+
+        <!-- =======================
+             AUDIOS & CAMERAS
+        ======================== -->
+
+        <div class="techzone-category-column">
+
+            <div class="techzone-category-head">
+
+                <h2>AUDIOS & CAMERAS</h2>
+
+                <a href="">View All</a>
+
+            </div>
+
+
+
+
+
+            <!-- BANNER -->
+
+            <div class="techzone-banner-card techzone-audio-banner">
+
+                <div class="techzone-banner-content">
+
+                    <h3>
+                        Best <br>
+                        Speaker <br>
+                        2023
+                    </h3>
+
+                </div>
+
+                <img
+                src="{% static 'images/speakerbanner.jpg' %}"
+                alt="">
+
+                <h1>Harman</h1>
+
+            </div>
+
+
+
+
+
+
+            <!-- ITEMS -->
+
+            <div class="techzone-items-grid">
+
+
+
+                <!-- ITEM -->
+
+                <div class="techzone-small-item">
+
+                    <div class="techzone-item-circle">
+
+                        <img
+                        src="{% static 'images/speaker.jpg' %}"
+                        alt="">
+
+                    </div>
+
+                    <h4>Speaker</h4>
+
+                    <p>12 Items</p>
+
+                </div>
+
+
+
+
+
+                <!-- ITEM -->
+
+                <div class="techzone-small-item">
+
+                    <div class="techzone-item-circle">
+
+                        <img
+                        src="{% static 'images/camera.jpg' %}"
+                        alt="">
+
+                    </div>
+
+                    <h4>DSLR Camera</h4>
+
+                    <p>9 Items</p>
+
+                </div>
+
+
+
+
+
+                <!-- ITEM -->
+
+                <div class="techzone-small-item">
+
+                    <div class="techzone-item-circle">
+
+                        <img
+                        src="{% static 'images/earbuds.jpg' %}"
+                        alt="">
+
+                    </div>
+
+                    <h4>Earbuds</h4>
+
+                    <p>5 Items</p>
+
+                </div>
+
+
+
+
+
+                <!-- ITEM -->
+
+                <div class="techzone-small-item">
+
+                    <div class="techzone-item-circle">
+
+                        <img
+                        src="{% static 'images/microphone.jpg' %}"
+                        alt="">
+
+                    </div>
+
+                    <h4>Microphone</h4>
+
+                    <p>14 Items</p>
+
+                </div>
+
+
+
+            </div>
+
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- =======================
+             GAMING
+        ======================== -->
+
+        <div class="techzone-category-column">
+
+            <div class="techzone-category-head">
+
+                <h2>GAMING</h2>
+
+                <a href="">View All</a>
+
+            </div>
+
+
+
+
+
+            <!-- BANNER -->
+
+            <div class="techzone-banner-card techzone-gaming-banner">
+
+                <div class="techzone-banner-content">
+
+                    <h3>
+                        WIRELESS <br>
+                        RGB GAMING <br>
+                        MOUSE
+                    </h3>
+
+                </div>
+
+                <img
+                src="{% static 'images/gamingmouse.jpg' %}"
+                alt="">
+
+                <h1>Logi</h1>
+
+            </div>
+
+
+
+
+
+
+            <!-- ITEMS -->
+
+            <div class="techzone-items-grid">
+
+
+
+                <div class="techzone-small-item">
+
+                    <div class="techzone-item-circle">
+
+                        <img
+                        src="{% static 'images/gaming1.jpg' %}"
+                        alt="">
+
+                    </div>
+
+                    <h4>Monitors</h4>
+
+                    <p>28 Items</p>
+
+                </div>
+
+
+
+
+
+
+                <div class="techzone-small-item">
+
+                    <div class="techzone-item-circle">
+
+                        <img
+                        src="{% static 'images/chair.jpg' %}"
+                        alt="">
+
+                    </div>
+
+                    <h4>Chair</h4>
+
+                    <p>12 Items</p>
+
+                </div>
+
+
+
+
+
+
+                <div class="techzone-small-item">
+
+                    <div class="techzone-item-circle">
+
+                        <img
+                        src="{% static 'images/control.jpg' %}"
+                        alt="">
+
+                    </div>
+
+                    <h4>Controller</h4>
+
+                    <p>18 Items</p>
+
+                </div>
+
+
+
+
+
+
+                <div class="techzone-small-item">
+
+                    <div class="techzone-item-circle">
+
+                        <img
+                        src="{% static 'images/laptop.jpg' %}"
+                        alt="">
+
+                    </div>
+
+                    <h4>Keyboard</h4>
+
+                    <p>22 Items</p>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- =======================
+             OFFICE EQUIPMENTS
+        ======================== -->
+
+        <div class="techzone-category-column">
+
+            <div class="techzone-category-head">
+
+                <h2>OFFICE EQUIPMENTS</h2>
+
+                <a href="">View All</a>
+
+            </div>
+
+
+
+
+
+            <!-- BANNER -->
+
+            <div class="techzone-banner-card techzone-office-banner">
+
+                <div class="techzone-banner-content techzone-office-content">
+
+                    <p>Home Thearter 4k</p>
+
+                    <h3>
+                        Laser Projector
+                    </h3>
+
+                </div>
+
+                <img
+                src="{% static 'images/printer1.jpg' %}"
+                alt="">
+
+            </div>
+
+
+
+
+
+
+            <!-- ITEMS -->
+
+            <div class="techzone-items-grid">
+
+
+
+                <div class="techzone-small-item">
+
+                    <div class="techzone-item-circle">
+
+                        <img
+                        src="{% static 'images/printer.jpg' %}"
+                        alt="">
+
+                    </div>
+
+                    <h4>Printers</h4>
+
+                    <p>9 Items</p>
+
+                </div>
+
+
+
+
+
+
+                <div class="techzone-small-item">
+
+                    <div class="techzone-item-circle">
+
+                        <img
+                        src="{% static 'images/router.jpg' %}"
+                        alt="">
+
+                    </div>
+
+                    <h4>Network</h4>
+
+                    <p>90 Items</p>
+
+                </div>
+
+
+
+
+
+
+                <div class="techzone-small-item">
+
+                    <div class="techzone-item-circle">
+
+                        <img
+                        src="{% static 'images/security.jpg' %}"
+                        alt="">
+
+                    </div>
+
+                    <h4>Security</h4>
+
+                    <p>11 Items</p>
+
+                </div>
+
+
+
+
+
+
+                <div class="techzone-small-item">
+
+                    <div class="techzone-item-circle">
+
+                        <img
+                        src="{% static 'images/projector.jpg' %}"
+                        alt="">
+
+                    </div>
+
+                    <h4>Projectors</h4>
+
+                    <p>17 Items</p>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+
+
+    </div>
+
+</section>
+
+{% load static %}
+
+<!-- =========================================
+     TECHX RECENTLY VIEWED SECTION
+========================================= -->
+
+<section class="techx-recent-section">
+
+    <!-- HEADER -->
+
+    <div class="techx-recent-header">
+
+        <h2>YOUR RECENTLY VIEWED</h2>
+
+        <a href="">View All</a>
+
+    </div>
+
+
+
+
+
+
+    <!-- PRODUCTS -->
+
+    <div class="techx-recent-products">
+
+
+
+        <!-- PRODUCT 1 -->
+
+        <div class="techx-recent-card">
+
+            <div class="techx-recent-top">
+
+                <span class="techx-recent-badge">
+                    NEW
+                </span>
+
+                <div class="techx-recent-circle"></div>
+
+            </div>
+
+
+
+            <img
+            src="{% static 'images/watch.png' %}"
+            alt="">
+
+
+
+            <p class="techx-review-count">
+                (152)
+            </p>
+
+
+
+            <h3>
+                Xomie Remid 8 Sport
+                Water Resistance Watch
+            </h3>
+
+
+
+            <h4>
+                $579.00
+            </h4>
+
+        </div>
+
+
+
+
+
+
+
+
+
+        <!-- PRODUCT 2 -->
+
+        <div class="techx-recent-card">
+
+            <div class="techx-recent-top">
+
+                <span class="techx-recent-badge">
+                    NEW
+                </span>
+
+                <div class="techx-recent-circle"></div>
+
+            </div>
+
+
+
+            <img
+            src="{% static 'images/laptop.jpg' %}"
+            alt="">
+
+
+
+            <h3>
+                Microte Surface 2.0
+                Laptop
+            </h3>
+
+
+
+            <h4>
+                $979.00
+            </h4>
+
+        </div>
+
+
+
+
+
+
+
+
+
+        <!-- PRODUCT 3 -->
+
+        <div class="techx-recent-card">
+
+            <div class="techx-recent-top">
+
+                <div></div>
+
+                <div class="techx-recent-circle"></div>
+
+            </div>
+
+
+
+            <img
+            src="{% static 'images/ipad.jpg' %}"
+            alt="">
+
+
+
+            <h3>
+                aPod Pro Tablet 2023
+                LTE + Wifi, GPS Cellular
+                12.9 Inch, 512GB
+            </h3>
+
+
+
+            <h4>
+                $979.00 - $1,259.00
+            </h4>
+
+        </div>
+
+
+
+
+
+
+
+
+
+        <!-- PRODUCT 4 -->
+
+        <div class="techx-recent-card">
+
+            <div class="techx-recent-top">
+
+                <span class="techx-recent-save">
+                    SAVE <br>
+                    $192.00
+                </span>
+
+                <div class="techx-recent-circle"></div>
+
+            </div>
+
+
+
+            <img
+            src="{% static 'images/mobile1.jpg' %}"
+            alt="">
+
+
+
+            <p class="techx-review-count">
+                (152)
+            </p>
+
+
+
+            <h3>
+                SROK Smart Phone
+                128GB, Oled Retina
+            </h3>
+
+
+
+            <div class="techx-price-wrap">
+
+                <span class="techx-new-price">
+                    $579.00
+                </span>
+
+                <span class="techx-old-price">
+                    $779.00
+                </span>
+
+            </div>
+
+        </div>
+
+
+
+    </div>
+
+</section>
+
+
+
+
+
+
+    
+<script>
+    // UNIQUE TIMER FOR DEALX SECTION
+
+let dealxCountdownDate =
+new Date().getTime() + (3 * 24 * 60 * 60 * 1000);
+
+
+// TIMER
+
+let dealxTimer = setInterval(function(){
+
+    let now = new Date().getTime();
+
+    let distance = dealxCountdownDate - now;
+
+
+
+    // DAYS
+
+    let days = Math.floor(
+        distance / (1000 * 60 * 60 * 24)
+    );
+
+
+
+    // HOURS
+
+    let hours = Math.floor(
+        (distance % (1000 * 60 * 60 * 24))
+        / (1000 * 60 * 60)
+    );
+
+
+
+    // MINUTES
+
+    let minutes = Math.floor(
+        (distance % (1000 * 60 * 60))
+        / (1000 * 60)
+    );
+
+
+
+    // SECONDS
+
+    let seconds = Math.floor(
+        (distance % (1000 * 60))
+        / 1000
+    );
+
+
+
+    // SHOW VALUES
+
+    document.getElementById("dealx-days").innerHTML =
+    String(days).padStart(2,'0');
+
+    document.getElementById("dealx-hours").innerHTML =
+    String(hours).padStart(2,'0');
+
+    document.getElementById("dealx-minutes").innerHTML =
+    String(minutes).padStart(2,'0');
+
+    document.getElementById("dealx-seconds").innerHTML =
+    String(seconds).padStart(2,'0');
+
+
+
+    // TIMER END
+
+    if(distance < 0){
+
+        clearInterval(dealxTimer);
+
+        document.getElementById("dealx-days").innerHTML = "00";
+        document.getElementById("dealx-hours").innerHTML = "00";
+        document.getElementById("dealx-minutes").innerHTML = "00";
+        document.getElementById("dealx-seconds").innerHTML = "00";
+
+    }
+
+},1000);
+
+function changeTechxHeadphone(image){
+
+    document.getElementById(
+        "techx-main-headphone"
+    ).src = image;
+
+}
+</script>
+
+{% endblock %}

@@ -1,0 +1,991 @@
+<style>
+    /* PERFUME PAGE */
+
+.perfume-page-section{
+    width: 100%;
+    padding: 70px 90px;
+    background: #fff;
+}
+
+
+/* TOP MENU */
+
+.perfume-top-menu{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 70px;
+}
+
+.perfume-menu-left{
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.perfume-menu-left span{
+    color: #999;
+    font-size: 24px;
+}
+
+.perfume-menu-link{
+    text-decoration: none;
+    color: #555;
+    font-size: 20px;
+    font-weight: 500;
+    position: relative;
+    transition: 0.3s;
+}
+
+.perfume-active-link{
+    color: #333;
+}
+
+.perfume-active-link::after{
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    bottom: -10px;
+
+    width: 100%;
+    height: 2px;
+
+    background: #555;
+}
+
+.perfume-filter-btn{
+    font-size: 20px;
+    color: #555;
+    cursor: pointer;
+}
+
+
+
+/* GRID */
+
+.perfume-product-grid{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 45px;
+}
+
+
+
+/* CARD */
+
+.perfume-product-card{
+    width: 100%;
+}
+
+.perfume-image-box{
+    width: 100%;
+    height: 650px;
+    overflow: hidden;
+}
+
+.perfume-image-box img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+    transition: 0.5s;
+}
+
+.perfume-product-card:hover img{
+    transform: scale(1.05);
+}
+
+
+
+/* CONTENT */
+
+.perfume-content{
+    padding-top: 25px;
+}
+
+.perfume-content h2{
+    font-size: 52px;
+    font-weight: 700;
+    color: #333;
+
+    margin-bottom: 12px;
+}
+
+.perfume-content p{
+    font-size: 20px;
+    color: #666;
+
+    line-height: 1.6;
+
+    margin-bottom: 20px;
+}
+
+.perfume-content h3{
+    font-size: 38px;
+    font-weight: 700;
+    color: #222;
+}
+
+
+
+/* RESPONSIVE */
+
+@media(max-width:1400px){
+
+    .perfume-product-grid{
+        grid-template-columns: repeat(2,1fr);
+    }
+
+}
+
+
+@media(max-width:768px){
+
+    .perfume-page-section{
+        padding: 40px 20px;
+    }
+
+    .perfume-top-menu{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .perfume-menu-left{
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .perfume-product-grid{
+        grid-template-columns: 1fr;
+    }
+
+    .perfume-image-box{
+        height: 500px;
+    }
+
+    .perfume-content h2{
+        font-size: 36px;
+    }
+
+}
+/* WOMEN DROPDOWN */
+
+.dropdown-menu-custom{
+    position: relative;
+}
+
+.custom-dropdown{
+    position: absolute;
+    top: 45px;
+    left: 0;
+
+    width: 220px;
+
+    background: #fff;
+
+    padding: 15px 0;
+
+    border-radius: 12px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+
+    list-style: none;
+
+    opacity: 0;
+    visibility: hidden;
+
+    transform: translateY(10px);
+
+    transition: 0.3s ease;
+
+    z-index: 999;
+}
+
+.dropdown-menu-custom:hover .custom-dropdown{
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.custom-dropdown li{
+    padding: 10px 20px;
+}
+
+.custom-dropdown li a{
+    text-decoration: none;
+
+    color: #555;
+
+    font-size: 17px;
+
+    transition: 0.3s;
+}
+
+.custom-dropdown li a:hover{
+    color: #ff6b81;
+    padding-left: 5px;
+}
+
+/* PERFUME BANNER */
+
+.perfume-banner-section{
+    width: 100%;
+    padding: 120px 80px;
+    background: #f5f5f5;
+}
+
+.perfume-banner-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 80px;
+}
+
+
+
+/* LEFT CONTENT */
+
+.perfume-banner-content{
+    width: 45%;
+}
+
+.perfume-banner-content h4{
+    font-size: 28px;
+    font-weight: 700;
+    color: #3f3f3f;
+
+    margin-bottom: 18px;
+
+    line-height: 1.5;
+}
+
+.perfume-banner-content h1{
+    font-size: 72px;
+    font-weight: 500;
+    color: #333;
+
+    margin-bottom: 30px;
+
+    line-height: 1.1;
+}
+
+.perfume-banner-content p{
+    font-size: 28px;
+    color: #555;
+
+    line-height: 1.8;
+}
+
+
+
+/* RIGHT IMAGE */
+
+.perfume-banner-image{
+    width: 55%;
+}
+
+.perfume-banner-image img{
+    width: 100%;
+    height: 700px;
+
+    object-fit: cover;
+}
+
+
+
+/* RESPONSIVE */
+
+@media(max-width:1200px){
+
+    .perfume-banner-container{
+        flex-direction: column;
+    }
+
+    .perfume-banner-content,
+    .perfume-banner-image{
+        width: 100%;
+    }
+
+}
+
+
+@media(max-width:768px){
+
+    .perfume-banner-section{
+        padding: 60px 20px;
+    }
+
+    .perfume-banner-content h1{
+        font-size: 42px;
+    }
+
+    .perfume-banner-content h4{
+        font-size: 22px;
+    }
+
+    .perfume-banner-content p{
+        font-size: 18px;
+    }
+
+    .perfume-banner-image img{
+        height: 450px;
+    }
+
+}
+
+/* PERFUME MARKET SECTION */
+
+.perfume-market-section{
+    width: 100%;
+    padding: 120px 90px;
+    background: #f5f5f5;
+}
+
+.perfume-market-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 80px;
+}
+
+
+
+
+/* LEFT CONTENT */
+
+.perfume-market-content{
+    width: 35%;
+}
+
+.perfume-market-content h1{
+    font-size: 78px;
+    font-weight: 400;
+    color: #3c3c3c;
+
+    line-height: 1.2;
+
+    margin-bottom: 40px;
+}
+
+.perfume-market-content p{
+    font-size: 28px;
+    color: #555;
+
+    line-height: 1.8;
+
+    margin-bottom: 45px;
+}
+
+.perfume-whatsapp-btn{
+    display: inline-block;
+
+    background: #61d85c;
+
+    color: #fff;
+    text-decoration: none;
+
+    padding: 18px 35px;
+
+    font-size: 24px;
+    font-weight: 500;
+
+    transition: 0.3s ease;
+}
+
+.perfume-whatsapp-btn:hover{
+    background: #48c143;
+}
+
+
+
+
+/* RIGHT GALLERY */
+
+.perfume-market-gallery{
+    width: 65%;
+
+    display: flex;
+    gap: 40px;
+}
+
+
+
+
+/* CARD */
+
+.perfume-gallery-card{
+    flex: 1;
+}
+
+.perfume-gallery-image{
+    width: 100%;
+    height: 900px;
+
+    overflow: hidden;
+
+    margin-bottom: 28px;
+}
+
+.perfume-gallery-image img{
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: 0.5s ease;
+}
+
+.perfume-gallery-card:hover img{
+    transform: scale(1.05);
+}
+
+
+
+/* BORDER RADIUS */
+
+.pink-radius{
+    border-top-left-radius: 180px;
+}
+
+.yellow-radius{
+    border-top-right-radius: 180px;
+}
+
+
+
+
+/* TEXT */
+
+.perfume-gallery-card h3{
+    text-align: center;
+
+    font-size: 42px;
+    font-weight: 700;
+
+    color: #444;
+}
+
+
+
+
+/* RESPONSIVE */
+
+@media(max-width:1400px){
+
+    .perfume-market-container{
+        flex-direction: column;
+    }
+
+    .perfume-market-content,
+    .perfume-market-gallery{
+        width: 100%;
+    }
+
+}
+
+
+@media(max-width:992px){
+
+    .perfume-market-gallery{
+        flex-direction: column;
+    }
+
+    .perfume-gallery-image{
+        height: 650px;
+    }
+
+}
+
+
+@media(max-width:768px){
+
+    .perfume-market-section{
+        padding: 70px 20px;
+    }
+
+    .perfume-market-content h1{
+        font-size: 52px;
+    }
+
+    .perfume-market-content p{
+        font-size: 20px;
+    }
+
+    .perfume-whatsapp-btn{
+        font-size: 18px;
+        padding: 15px 25px;
+    }
+
+    .perfume-gallery-card h3{
+        font-size: 30px;
+    }
+
+}
+</style>
+{% extends 'base.html' %}
+
+{% block content %}
+
+{% load static %}
+
+<section class="perfume-page-section">
+
+    <!-- TOP MENU -->
+
+    <div class="perfume-top-menu">
+
+        <div class="perfume-menu-left">
+
+            <a href="#" class="perfume-menu-link">
+                All Fragrances
+            </a>
+
+            <span>|</span>
+
+            <a href="#" class="perfume-menu-link perfume-active-link">
+                Incense & Wood
+            </a>
+
+            <a href="#" class="perfume-menu-link">
+                Natural Freshness
+            </a>
+
+            <a href="#" class="perfume-menu-link">
+                Exclusive
+            </a>
+
+        </div>
+
+        <div class="perfume-filter-btn">
+            Filter +
+        </div>
+
+    </div>
+
+
+
+    <!-- PERFUME PRODUCTS -->
+
+    <div class="perfume-product-grid">
+
+
+        <!-- CARD 1 -->
+
+        <div class="perfume-product-card">
+
+            <div class="perfume-image-box">
+
+                <img src="{% static 'images/perfume1.jpg' %}"
+                alt="">
+
+            </div>
+
+            <div class="perfume-content">
+
+                <h2>GOE</h2>
+
+                <p>
+                    Perfect for creating a refreshing atmosphere
+                </p>
+
+                <h3>340€</h3>
+
+            </div>
+
+        </div>
+
+
+
+
+        <!-- CARD 2 -->
+
+        <div class="perfume-product-card">
+
+            <div class="perfume-image-box">
+
+                <img src="{% static 'images/perfume2.jpg' %}"
+                alt="">
+
+            </div>
+
+            <div class="perfume-content">
+
+                <h2>GOE-CLAVO</h2>
+
+                <p>
+                    Perfect for creating a refreshing atmosphere.
+                </p>
+
+                <h3>340€</h3>
+
+            </div>
+
+        </div>
+
+
+
+
+
+        <!-- CARD 3 -->
+
+        <div class="perfume-product-card">
+
+            <div class="perfume-image-box">
+
+                <img src="{% static 'images/perfume3.jpg' %}"
+                alt="">
+
+            </div>
+
+            <div class="perfume-content">
+
+                <h2>JAMAREH</h2>
+
+                <p>
+                    Perfect for creating a refreshing atmosphere.
+                </p>
+
+                <h3>340€</h3>
+
+            </div>
+
+        </div>
+
+
+
+
+
+        <!-- CARD 4 -->
+
+        <div class="perfume-product-card">
+
+            <div class="perfume-image-box">
+
+                <img src="{% static 'images/perfume4.jpg' %}"
+                alt="">
+
+            </div>
+
+            <div class="perfume-content">
+
+                <h2>CERGETADE</h2>
+
+                <p>
+                    Perfect for creating a refreshing atmosphere.
+                </p>
+
+                <h3>340€</h3>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+{% load static %}
+
+<section class="perfume-banner-section">
+
+    <div class="perfume-banner-container">
+
+        <!-- LEFT CONTENT -->
+
+        <div class="perfume-banner-content">
+
+            <h4>
+                Immerse Yourself in the Essence of Nature
+            </h4>
+
+            <h1>
+                Experience the Fragrance
+            </h1>
+
+            <p>
+                Discover the art of scent with our premium,
+                handcrafted fragrances that transform any
+                space into a sensory haven.
+            </p>
+
+        </div>
+
+
+
+        <!-- RIGHT IMAGE -->
+
+        <div class="perfume-banner-image">
+
+            <img src="{% static 'images/perfumebanner.jpg' %}"
+            alt="">
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PERFUME PRODUCTS -->
+
+    <div class="perfume-product-grid">
+
+
+        <!-- CARD 1 -->
+
+        <div class="perfume-product-card">
+
+            <div class="perfume-image-box">
+
+                <img src="{% static 'images/perfume5.jpg' %}"
+                alt="">
+
+            </div>
+
+            <div class="perfume-content">
+
+                <h2>GOE</h2>
+
+                <p>
+                    Perfect for creating a refreshing atmosphere
+                </p>
+
+                <h3>340€</h3>
+
+            </div>
+
+        </div>
+
+
+
+
+        <!-- CARD 2 -->
+
+        <div class="perfume-product-card">
+
+            <div class="perfume-image-box">
+
+                <img src="{% static 'images/perfume6.jpg' %}"
+                alt="">
+
+            </div>
+
+            <div class="perfume-content">
+
+                <h2>GOE-CLAVO</h2>
+
+                <p>
+                    Perfect for creating a refreshing atmosphere.
+                </p>
+
+                <h3>340€</h3>
+
+            </div>
+
+        </div>
+
+
+
+
+
+        <!-- CARD 3 -->
+
+        <div class="perfume-product-card">
+
+            <div class="perfume-image-box">
+
+                <img src="{% static 'images/perfume7.jpg' %}"
+                alt="">
+
+            </div>
+
+            <div class="perfume-content">
+
+                <h2>JAMAREH</h2>
+
+                <p>
+                    Perfect for creating a refreshing atmosphere.
+                </p>
+
+                <h3>340€</h3>
+
+            </div>
+
+        </div>
+
+
+
+
+
+        <!-- CARD 4 -->
+
+        <div class="perfume-product-card">
+
+            <div class="perfume-image-box">
+
+                <img src="{% static 'images/perfume8.jpg' %}"
+                alt="">
+
+            </div>
+
+            <div class="perfume-content">
+
+                <h2>CERGETADE</h2>
+
+                <p>
+                    Perfect for creating a refreshing atmosphere.
+                </p>
+
+                <h3>340€</h3>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+{% load static %}
+
+<section class="perfume-market-section">
+
+    <div class="perfume-market-container">
+
+
+        <!-- LEFT CONTENT -->
+
+        <div class="perfume-market-content">
+
+            <h1>
+                #1 In the USA <br>
+                market
+            </h1>
+
+            <p>
+                Experience the benefits of our fragrances:
+                premium quality, long-lasting effect,
+                and natural aromas that effortlessly
+                elevate every space.
+            </p>
+
+            <a href="#" class="perfume-whatsapp-btn">
+                Contact on Whatsapp
+            </a>
+
+        </div>
+
+
+
+
+
+        <!-- RIGHT IMAGES -->
+
+        <div class="perfume-market-gallery">
+
+
+            <!-- CARD 1 -->
+
+            <div class="perfume-gallery-card">
+
+                <div class="perfume-gallery-image pink-radius">
+
+                    <img src="{% static 'images/pinkperfume.jpg' %}"
+                    alt="">
+
+                </div>
+
+                <h3>Pink Premium</h3>
+
+            </div>
+
+
+
+
+
+            <!-- CARD 2 -->
+
+            <div class="perfume-gallery-card">
+
+                <div class="perfume-gallery-image">
+
+                    <img src="{% static 'images/nature.jpg' %}"
+                    alt="">
+
+                </div>
+
+                <h3>Nature Collection</h3>
+
+            </div>
+
+
+
+
+
+
+            <!-- CARD 3 -->
+
+            <div class="perfume-gallery-card">
+
+                <div class="perfume-gallery-image yellow-radius">
+
+                    <img src="{% static 'images/perfumegirl.jpg' %}"
+                    alt="">
+
+                </div>
+
+                <h3>Visit Store</h3>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="instagram-section">
+
+    <h2>
+        Follow Us On Instagram
+    </h2>
+
+    <div class="instagram-gallery">
+
+        <div class="insta-img small">
+            <img src="{% static 'images/image (9).png' %}" alt="">
+        </div>
+
+        <div class="insta-img big">
+            <img src="{% static 'images/image(1).jpg' %}" alt="">
+        </div>
+
+        <div class="insta-img small">
+            <img src="{% static 'images/image(2).jpg' %}" alt="">
+        </div>
+
+        <div class="insta-img small">
+            <img src="{% static 'images/image(1).png' %}" alt="">
+        </div>
+
+        <div class="insta-img big">
+            <img src="{% static 'images/image(2).png' %}" alt="">
+        </div>
+
+        <div class="insta-img small">
+            <img src="{% static 'images/image(3).png' %}" alt="">
+        </div>
+
+    </div>
+
+</section>
+
+
+{% endblock %}

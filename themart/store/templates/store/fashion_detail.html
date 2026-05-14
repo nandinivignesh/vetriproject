@@ -1,0 +1,447 @@
+<style>
+    /* ==================================
+   FASHION DETAIL PAGE
+================================== */
+
+.fashion-detail-section{
+    width:85%;
+    margin:100px auto;
+}
+
+
+
+
+
+
+
+
+/* CONTAINER */
+
+.fashion-detail-container{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:80px;
+    align-items:center;
+}
+
+
+
+
+
+
+
+
+/* IMAGE */
+
+.fashion-detail-image img{
+    width:100%;
+    height:700px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+
+
+
+
+
+
+
+/* CONTENT */
+
+.fashion-detail-content h1{
+    font-size:52px;
+    color:#111;
+    margin-bottom:25px;
+    font-weight:600;
+}
+
+
+
+
+
+
+
+
+/* PRICE */
+
+.fashion-detail-content h2{
+    font-size:42px;
+    color:#444;
+    margin-bottom:35px;
+}
+
+
+
+
+
+
+
+
+/* DESCRIPTION */
+
+.fashion-detail-description{
+    font-size:22px;
+    line-height:1.8;
+    color:#777;
+    margin-bottom:40px;
+}
+
+
+
+
+
+
+
+
+/* BOX */
+
+.fashion-detail-box{
+    display:flex;
+    align-items:center;
+    gap:20px;
+    margin-bottom:25px;
+}
+
+.fashion-detail-box h4{
+    font-size:26px;
+    color:black;
+}
+
+.fashion-detail-box span{
+    font-size:24px;
+    color:#777;
+}
+
+
+
+
+
+
+
+
+/* BUTTON */
+
+.fashion-detail-cart-btn{
+    display:inline-block;
+
+    margin-top:30px;
+
+    background:black;
+    color:white;
+
+    padding:18px 45px;
+
+    border-radius:50px;
+
+    text-decoration:none;
+
+    font-size:22px;
+
+    transition:0.4s;
+}
+
+.fashion-detail-cart-btn:hover{
+    background:#444;
+}
+
+/* =========================
+   FASHION DETAIL RESPONSIVE
+========================= */
+
+@media(max-width:991px){
+
+    .fashion-detail-section{
+        width:90%;
+        margin:70px auto;
+    }
+
+
+
+
+
+
+    /* CONTAINER */
+
+    .fashion-detail-container{
+        grid-template-columns:1fr;
+        gap:50px;
+    }
+
+
+
+
+
+
+    /* IMAGE */
+
+    .fashion-detail-image img{
+        height:550px;
+    }
+
+
+
+
+
+
+    /* CONTENT */
+
+    .fashion-detail-content{
+        text-align:center;
+    }
+
+    .fashion-detail-content h1{
+        font-size:42px;
+    }
+
+    .fashion-detail-content h2{
+        font-size:34px;
+    }
+
+    .fashion-detail-description{
+        font-size:20px;
+    }
+
+
+
+
+
+
+    /* BOX */
+
+    .fashion-detail-box{
+        justify-content:center;
+    }
+
+    .fashion-detail-box h4{
+        font-size:22px;
+    }
+
+    .fashion-detail-box span{
+        font-size:20px;
+    }
+
+
+
+
+
+
+    /* BUTTON */
+
+    .fashion-detail-cart-btn{
+        font-size:20px;
+        padding:16px 38px;
+    }
+
+}
+
+
+
+
+
+/* MOBILE */
+
+@media(max-width:576px){
+
+    .fashion-detail-section{
+        width:95%;
+        margin:50px auto;
+    }
+
+
+
+
+
+
+    /* IMAGE */
+
+    .fashion-detail-image img{
+        height:400px;
+    }
+
+
+
+
+
+
+    /* CONTENT */
+
+    .fashion-detail-content h1{
+        font-size:32px;
+        margin-bottom:18px;
+    }
+
+    .fashion-detail-content h2{
+        font-size:28px;
+        margin-bottom:25px;
+    }
+
+    .fashion-detail-description{
+        font-size:17px;
+        line-height:1.7;
+        margin-bottom:30px;
+    }
+
+
+
+
+
+
+    /* BOX */
+
+    .fashion-detail-box{
+        flex-direction:column;
+        gap:8px;
+        margin-bottom:20px;
+    }
+
+    .fashion-detail-box h4{
+        font-size:20px;
+    }
+
+    .fashion-detail-box span{
+        font-size:18px;
+    }
+
+
+
+
+
+
+    /* BUTTON */
+
+    .fashion-detail-cart-btn{
+        width:100%;
+        text-align:center;
+        font-size:18px;
+        padding:15px 20px;
+    }
+
+}
+</style>
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+
+<section class="fashion-detail-section">
+
+    <div class="fashion-detail-container">
+
+
+
+        <!-- IMAGE -->
+
+        <div class="fashion-detail-image">
+
+            <img
+            src="{{ product.image.url }}"
+            alt="">
+
+        </div>
+
+
+
+
+
+
+
+
+        <!-- CONTENT -->
+
+        <div class="fashion-detail-content">
+
+
+            <!-- TITLE -->
+
+            <h1>
+                {{ product.name }}
+            </h1>
+
+
+
+
+
+
+            <!-- PRICE -->
+
+            <h2>
+                ${{ product.price }}
+            </h2>
+
+
+
+
+
+
+            <!-- DESCRIPTION -->
+
+            <p class="fashion-detail-description">
+
+                {{ product.description }}
+
+            </p>
+
+
+
+
+
+
+
+
+            <!-- COLOR -->
+
+            <div class="fashion-detail-box">
+
+                <h4>Color :</h4>
+
+                <span>
+                    {{ product.color }}
+                </span>
+
+            </div>
+
+
+
+
+
+
+
+
+            <!-- SIZE -->
+
+            <div class="fashion-detail-box">
+
+                <h4>Size :</h4>
+
+                <span>
+                    {{ product.size }}
+                </span>
+
+            </div>
+
+
+
+
+
+
+
+
+            <!-- BUTTON -->
+
+            <a
+            href="{% url 'add_to_cart' product.id %}"
+            class="fashion-detail-cart-btn">
+
+                Add To Cart
+
+            </a>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

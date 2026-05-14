@@ -1,0 +1,772 @@
+<style>
+    /* ===================================
+   SHIRT PAGE
+=================================== */
+
+.shirt-page-section{
+    width:82%;
+    margin:100px auto;
+}
+
+
+
+
+
+
+/* TOPBAR */
+
+.shirt-topbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:70px;
+}
+
+
+
+
+
+
+/* LEFT CATEGORY */
+
+.shirt-categories{
+    display:flex;
+    gap:45px;
+}
+
+.shirt-categories a{
+    text-decoration:none;
+    color:#8f8f8f;
+    font-size:28px;
+    font-weight:500;
+}
+
+.shirt-active{
+    color:black !important;
+    border-bottom:2px solid black;
+    padding-bottom:8px;
+}
+
+
+
+
+
+
+
+
+/* RIGHT TOOLS */
+
+.shirt-right-tools{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+
+
+
+
+
+/* FILTER */
+
+.shirt-filter-btn{
+    width:140px;
+    height:60px;
+    border:1px solid #dcdcdc;
+    background:white;
+    font-size:22px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.shirt-filter-btn i{
+    margin-right:10px;
+}
+
+
+
+
+
+
+
+
+/* SEARCH */
+
+.shirt-search-box{
+    width:220px;
+    height:60px;
+    border:1px solid #dcdcdc;
+    border-radius:8px;
+
+    display:flex;
+    align-items:center;
+
+    padding:0 20px;
+}
+
+.shirt-search-box i{
+    color:#777;
+    font-size:20px;
+}
+
+.shirt-search-box input{
+    border:none;
+    outline:none;
+    margin-left:15px;
+    width:100%;
+    font-size:20px;
+}
+
+
+
+
+
+
+
+
+/* GRID */
+
+.shirt-product-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:35px;
+}
+
+
+
+
+
+
+
+
+/* CARD */
+
+.shirt-card{
+    position:relative;
+}
+
+
+
+
+
+
+
+
+/* IMAGE */
+
+.shirt-image-box{
+    position:relative;
+    overflow:hidden;
+}
+
+.shirt-image-box img{
+    width:100%;
+    height:520px;
+    object-fit:cover;
+
+    transition:0.5s;
+}
+
+.shirt-card:hover .shirt-image-box img{
+    transform:scale(1.05);
+}
+
+
+
+
+
+
+
+
+/* OVERLAY */
+
+.shirt-overlay{
+    position:absolute;
+
+    left:50%;
+    bottom:-80px;
+
+    transform:translateX(-50%);
+
+    transition:0.5s;
+}
+
+.shirt-card:hover .shirt-overlay{
+    bottom:30px;
+}
+
+.shirt-overlay a{
+    text-decoration:none;
+
+    background:white;
+    color:black;
+
+    padding:16px 40px;
+
+    border-radius:50px;
+
+    font-size:12px;
+    font-weight:500;
+
+    box-shadow:0 10px 20px rgba(0,0,0,0.08);
+}
+
+
+
+
+
+
+
+
+/* CONTENT */
+
+.shirt-content{
+    margin-top:20px;
+}
+
+.shirt-name-row{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.shirt-name-row h3{
+    font-size:26px;
+    font-weight:500;
+    color:#666;
+}
+
+.shirt-name-row i{
+    font-size:30px;
+    color:#999;
+    cursor:pointer;
+}
+
+.shirt-content p{
+    margin-top:12px;
+    font-size:28px;
+    color:#666;
+}
+/* WOMEN DROPDOWN */
+
+.dropdown-menu-custom{
+    position: relative;
+}
+
+.custom-dropdown{
+    position: absolute;
+    top: 45px;
+    left: 0;
+
+    width: 220px;
+
+    background: #fff;
+
+    padding: 15px 0;
+
+    border-radius: 12px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+
+    list-style: none;
+
+    opacity: 0;
+    visibility: hidden;
+
+    transform: translateY(10px);
+
+    transition: 0.3s ease;
+
+    z-index: 999;
+}
+
+.dropdown-menu-custom:hover .custom-dropdown{
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.custom-dropdown li{
+    padding: 10px 20px;
+}
+
+.custom-dropdown li a{
+    text-decoration: none;
+
+    color: #555;
+
+    font-size: 17px;
+
+    transition: 0.3s;
+}
+
+.custom-dropdown li a:hover{
+    color: #ff6b81;
+    padding-left: 5px;
+}
+
+/* =========================
+   SHIRT PAGE RESPONSIVE
+========================= */
+
+@media(max-width:991px){
+
+    .shirt-page-section{
+        width:90%;
+        margin:70px auto;
+    }
+
+
+
+
+
+
+    /* TOPBAR */
+
+    .shirt-topbar{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:30px;
+        margin-bottom:50px;
+    }
+
+
+
+
+
+
+    /* CATEGORIES */
+
+    .shirt-categories{
+        flex-wrap:wrap;
+        gap:25px;
+    }
+
+    .shirt-categories a{
+        font-size:22px;
+    }
+
+
+
+
+
+
+    /* TOOLS */
+
+    .shirt-right-tools{
+        width:100%;
+        flex-wrap:wrap;
+    }
+
+    .shirt-filter-btn{
+        width:120px;
+        height:55px;
+        font-size:18px;
+    }
+
+    .shirt-search-box{
+        flex:1;
+        min-width:250px;
+        height:55px;
+    }
+
+    .shirt-search-box input{
+        font-size:18px;
+    }
+
+
+
+
+
+
+    /* GRID */
+
+    .shirt-product-grid{
+        grid-template-columns:repeat(2,1fr);
+        gap:30px;
+    }
+
+
+
+
+
+
+    /* IMAGE */
+
+    .shirt-image-box img{
+        height:420px;
+    }
+
+
+
+
+
+
+    /* CONTENT */
+
+    .shirt-name-row h3{
+        font-size:22px;
+    }
+
+    .shirt-name-row i{
+        font-size:26px;
+    }
+
+    .shirt-content p{
+        font-size:24px;
+    }
+
+}
+
+
+
+
+
+/* MOBILE */
+
+@media(max-width:576px){
+
+    .shirt-page-section{
+        width:95%;
+        margin:50px auto;
+    }
+
+
+
+
+
+
+    /* TOPBAR */
+
+    .shirt-topbar{
+        gap:20px;
+        margin-bottom:35px;
+    }
+
+
+
+
+
+
+    /* CATEGORIES */
+
+    .shirt-categories{
+        gap:18px;
+    }
+
+    .shirt-categories a{
+        font-size:17px;
+    }
+
+
+
+
+
+
+    /* TOOLS */
+
+    .shirt-right-tools{
+        flex-direction:column;
+        align-items:stretch;
+        gap:15px;
+    }
+
+    .shirt-filter-btn{
+        width:100%;
+        height:50px;
+        font-size:16px;
+    }
+
+    .shirt-search-box{
+        width:100%;
+        min-width:100%;
+        height:50px;
+        padding:0 15px;
+    }
+
+    .shirt-search-box input{
+        font-size:16px;
+    }
+
+
+
+
+
+
+    /* GRID */
+
+    .shirt-product-grid{
+        grid-template-columns:1fr;
+        gap:25px;
+    }
+
+
+
+
+
+
+    /* IMAGE */
+
+    .shirt-image-box img{
+        height:350px;
+    }
+
+
+
+
+
+
+    /* OVERLAY */
+
+    .shirt-overlay a{
+        padding:14px 30px;
+        font-size:11px;
+    }
+
+
+
+
+
+
+    /* CONTENT */
+
+    .shirt-name-row h3{
+        font-size:18px;
+    }
+
+    .shirt-name-row i{
+        font-size:22px;
+    }
+
+    .shirt-content p{
+        font-size:20px;
+    }
+
+
+
+
+
+
+    /* DROPDOWN */
+
+    .custom-dropdown{
+        position:static;
+
+        width:100%;
+
+        opacity:1;
+        visibility:visible;
+
+        transform:none;
+
+        display:none;
+
+        margin-top:10px;
+
+        box-shadow:none;
+
+        border:1px solid #eee;
+    }
+
+    .dropdown-menu-custom:hover .custom-dropdown{
+        display:block;
+    }
+
+    .custom-dropdown li{
+        padding:8px 15px;
+    }
+
+    .custom-dropdown li a{
+        font-size:14px;
+    }
+
+}
+
+</style>
+
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+
+<section class="shirt-page-section">
+
+
+    <!-- TOP BAR -->
+
+    <div class="shirt-topbar">
+
+        <div class="shirt-categories">
+
+            <a href="{% url 'all_products' %}">
+                All Products
+            </a>
+
+            <a href="{% url 'women_page' %}">
+                Women
+            </a>
+
+            <a
+            href="{% url 'shirt_page' %}"
+            class="shirt-active">
+
+                Men
+
+            </a>
+
+            <a href="{% url 'children_page' %}">
+                Children
+            </a>
+
+        </div>
+
+
+
+
+
+
+        <!-- RIGHT -->
+
+        <div class="shirt-right-tools">
+
+            <button class="shirt-filter-btn">
+                <i class="fa-solid fa-sliders"></i>
+                Filter
+            </button>
+
+            <div class="shirt-search-box">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                type="text"
+                placeholder="Search">
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+
+
+
+
+
+    <!-- PRODUCT GRID -->
+
+    <div class="shirt-product-grid">
+
+
+        {% for product in products %}
+
+        <div class="shirt-card">
+
+
+
+            <!-- IMAGE -->
+
+            <div class="shirt-image-box">
+
+                <img
+                src="{{ product.image.url }}"
+                alt="">
+
+
+
+
+
+                <!-- QUICK VIEW -->
+
+                <div class="shirt-overlay">
+
+                    <a
+                    href="{% url 'fashion_detail' product.id %}">
+
+                        Quick View
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+
+
+
+
+
+
+            <!-- CONTENT -->
+
+            <div class="shirt-content">
+
+                <div class="shirt-name-row">
+
+                    <h3>
+                        {{ product.name }}
+                    </h3>
+
+                    
+                    <a href="{% url 'add_fashion_wishlist' product.id %}">
+
+    
+
+    <i class="fa-regular fa-heart shirt-heart-icon"></i>
+
+</a>
+
+                </div>
+
+                <p>
+                    ${{ product.price }}
+                </p>
+
+            </div>
+
+        </div>
+
+        {% endfor %}
+
+    </div>
+
+</section>
+
+<section class="instagram-section">
+
+   
+
+    <div class="instagram-gallery">
+
+        <div class="insta-img small">
+            <img src="{% static 'images/image (9).png' %}" alt="">
+        </div>
+
+        <div class="insta-img big">
+            <img src="{% static 'images/image(1).jpg' %}" alt="">
+        </div>
+
+        <div class="insta-img small">
+            <img src="{% static 'images/image(2).jpg' %}" alt="">
+        </div>
+
+        <div class="insta-img small">
+            <img src="{% static 'images/image(1).png' %}" alt="">
+        </div>
+
+        <div class="insta-img big">
+            <img src="{% static 'images/image(2).png' %}" alt="">
+        </div>
+
+        <div class="insta-img small">
+            <img src="{% static 'images/image(3).png' %}" alt="">
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

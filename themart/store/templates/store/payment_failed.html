@@ -1,0 +1,116 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<style>
+
+.failed-box{
+    height: 80vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.failed-box h1{
+    font-size: 70px;
+    color: red;
+}
+
+.failed-box p{
+    font-size: 24px;
+    margin-top: 20px;
+}
+
+.failed-btn{
+    margin-top: 30px;
+    padding: 14px 40px;
+    background: black;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+/* =========================
+   FAILED PAGE RESPONSIVE
+========================= */
+
+@media(max-width:991px){
+
+    .failed-box{
+        padding:40px;
+        text-align:center;
+    }
+
+    .failed-box h1{
+        font-size:55px;
+    }
+
+    .failed-box p{
+        font-size:20px;
+    }
+
+    .failed-btn{
+        padding:12px 35px;
+        font-size:18px;
+    }
+
+}
+
+
+
+
+
+/* MOBILE */
+
+@media(max-width:576px){
+
+    .failed-box{
+        height:auto;
+        min-height:70vh;
+
+        padding:30px 20px;
+    }
+
+    .failed-box h1{
+        font-size:38px;
+        line-height:1.3;
+    }
+
+    .failed-box p{
+        font-size:17px;
+        line-height:1.6;
+
+        margin-top:15px;
+    }
+
+    .failed-btn{
+        width:100%;
+
+        text-align:center;
+
+        padding:14px 20px;
+
+        font-size:16px;
+    }
+
+}
+</style>
+
+<div class="failed-box">
+
+    <h1>
+        Payment Failed
+    </h1>
+
+    <p>
+        Something went wrong with payment.
+    </p>
+
+    <a href="{% url 'checkout' %}" class="failed-btn">
+        Try Again
+    </a>
+
+</div>
+
+{% endblock %}

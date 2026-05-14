@@ -1,0 +1,161 @@
+{% extends 'base.html' %}
+
+{% load static %}
+
+{% block content %}
+
+<style>
+
+.wishlist-section{
+    padding: 60px 8%;
+    background: #f8f8f8;
+    min-height: 100vh;
+}
+
+.wishlist-title{
+    text-align: center;
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 50px;
+}
+
+.wishlist-container{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 30px;
+}
+
+.wishlist-card{
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.wishlist-card:hover{
+    transform: translateY(-5px);
+}
+
+.wishlist-image{
+    width: 100%;
+    height: 320px;
+    overflow: hidden;
+}
+
+.wishlist-image img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.wishlist-content{
+    padding: 20px;
+    text-align: center;
+}
+
+.wishlist-content h3{
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.wishlist-content p{
+    font-size: 22px;
+    color: #ff4d6d;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.cart-btn{
+    display: inline-block;
+    padding: 12px 28px;
+    background: black;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.cart-btn:hover{
+    background: #ff4d6d;
+    color: white;
+}
+
+.empty-text{
+    text-align: center;
+    font-size: 28px;
+    color: gray;
+}
+
+@media(max-width:992px){
+
+    .wishlist-container{
+        grid-template-columns: repeat(2,1fr);
+    }
+
+}
+
+@media(max-width:576px){
+
+    .wishlist-container{
+        grid-template-columns: 1fr;
+    }
+
+}
+
+</style>
+
+
+<section class="wishlist-section">
+
+    <h1 class="wishlist-title">
+        My Wishlist
+    </h1>
+
+    {% if wishlist_items %}
+
+    <div class="wishlist-container">
+
+        {% for item in wishlist_items %}
+
+        <div class="wishlist-card">
+
+            <div class="wishlist-image">
+
+                <img src="{{ item.product.image.url }}" alt="">
+
+            </div>
+
+            <div class="wishlist-content">
+
+                <h3>
+                    {{ item.product.name }}
+                </h3>
+
+                <p>
+                    ₹{{ item.product.price }}
+                </p>
+
+                <a href="{% url 'add_to_cart' item.product.id %}" class="cart-btn">
+                    Add To Cart
+                </a>
+
+            </div>
+
+        </div>
+
+        {% endfor %}
+
+    </div>
+
+    {% else %}
+
+    <p class="empty-text">
+        Wishlist is Empty
+    </p>
+
+    {% endif %}
+
+</section>
+
+{% endblock %}

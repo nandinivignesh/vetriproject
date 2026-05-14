@@ -1,0 +1,67 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="container text-center py-5">
+
+    <h1 class="mb-4">
+        Razorpay Payment
+    </h1>
+
+    <h3 class="mb-5">
+        Total : ₹{{ final_total }}
+    </h3>
+
+    <button id="rzp-button" class="btn btn-dark btn-lg">
+        Pay Now
+    </button>
+
+</div>
+
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+
+<script>
+
+var options = {
+
+    "key": "2J30CaVKk3s3G8MKDsXiesLT",
+
+    "amount": "{{ final_total|floatformat:0 }}00",
+
+    "currency": "INR",
+
+    "name": "The Mart",
+
+    "description": "Order Payment",
+
+    "handler": function (response){
+
+        window.location.href = "/cod-success/";
+
+    },
+
+    "modal": {
+
+        "ondismiss": function(){
+
+            window.location.href = "/payment-failed/";
+
+        }
+
+    }
+
+};
+
+var rzp1 = new Razorpay(options);
+
+document.getElementById('rzp-button').onclick = function(e){
+
+    rzp1.open();
+
+    e.preventDefault();
+
+}
+
+</script>
+
+{% endblock %}
